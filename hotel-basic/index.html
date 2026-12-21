@@ -72,7 +72,45 @@ footer h3{margin-bottom:16px;color:#fff}footer a{display:block;padding:5px 0;opa
 /* layout variant 1 for hotel-basic */
 .sec-head,.center{text-align:center}.card{border-radius:26px!important}.btn{border-radius:999px!important}section h2{letter-spacing:-.01em}
 </style>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%2317557f%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2744%27%20font-size%3D%2734%27%20text-anchor%3D%27middle%27%20fill%3D%27%23fff%27%20font-family%3D%27sans-serif%27%20font-weight%3D%27700%27%3EP%3C/text%3E%3C/svg%3E"></head><body>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%2317557f%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2744%27%20font-size%3D%2734%27%20text-anchor%3D%27middle%27%20fill%3D%27%23fff%27%20font-family%3D%27sans-serif%27%20font-weight%3D%27700%27%3EP%3C/text%3E%3C/svg%3E"><style>/* mobile-header-fix */
+@media(max-width:900px){
+header .hbar,header .bar,header .hwrap,header .head-row,header.site>.wrap,header>.wrap.nav{display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:11px!important;padding-right:16px!important;box-sizing:border-box!important}
+header .nav,.pnav{display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:11px!important;box-sizing:border-box!important}
+header .nav{width:100%!important}
+header .logo,.pnav .logo{order:1!important;margin-left:0!important;margin-right:auto!important;min-width:0!important;flex:0 1 auto!important}
+header .logo b{overflow:hidden;text-overflow:ellipsis}
+header .head-right,header .hbtns,.pnav-actions{order:2!important;margin-left:auto!important;margin-right:0!important;display:flex!important;align-items:center!important;gap:11px!important;flex:none!important}
+header .lang,header .lang-toggle,header .lang-switch,header .lang-btn,header #langBtn,header .pill#langB,.pnav .lang-toggle{order:2!important;margin-left:0!important;margin-right:0!important;flex:none!important}
+header .lang,header .lang-toggle,header .lang-switch{display:inline-flex!important;align-items:stretch!important}
+header .cartbtn,header .cart-btn,header .cartb,header #cartBtn{order:3!important;margin-left:0!important;margin-right:0!important;flex:none!important}
+header .hcta,header .callbtn,header .head-call,header .header-cta,header .header-call{order:3!important;margin-left:0!important;margin-right:0!important;flex:none!important}
+header .burger,header .menu-btn,header .menu-toggle,.pnav .hamb{order:4!important;margin-left:0!important;margin-right:0!important;flex:none!important}
+header nav.main,header .nav-links,header .mobile-nav,header .mnav,header .mobilemenu{order:5!important}
+header .lang button,header .lang-toggle button,header .lang-switch button,.pnav .lang-toggle button{padding:4px 8px!important;font-size:12px!important;min-height:26px!important;line-height:1.2!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
+header #langBtn,header .lang-btn,header .pill#langB{padding:5px 10px!important;font-size:12px!important;min-height:28px!important;line-height:1.2!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
+}
+</style>
+<style>/* mobile-overflow-fix */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+img,video,iframe,canvas,svg,table{max-width:100%}
+@media (max-width:767px){
+*,*::before,*::after{box-sizing:border-box}
+body{position:relative;width:100%}
+img,video{height:auto}
+iframe{width:100%}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+pre{overflow-x:auto;max-width:100%}
+main,section,footer{max-width:100%;overflow-x:clip}
+div,section,article,aside,li,form,fieldset{min-width:0}
+.marquee,.ticker,.marquee-wrap,.ticker-wrap{overflow:hidden;max-width:100%}
+[class*="drawer"],[class*="modal"],[class*="popup"],[class*="dialog"]{max-width:100vw}
+form{grid-template-columns:1fr!important}
+form>*{grid-column:1/-1!important;min-width:0;max-width:100%}
+form input,form select,form textarea{width:100%!important;max-width:100%;box-sizing:border-box;font-size:16px}
+form label{display:block}
+.form-row,.field-row,.form-grid,.fields,.checkout-grid,.order-grid{grid-template-columns:1fr!important}
+}
+</style></head><body>
 <header class="site"><div class="wrap nav"><a class="logo" href="#top"><span class="mark">P</span><span><b><span>Padma Residency</span></b><small>Padma Residency Hotel</small></span></a>
 <nav class="menu" id="menu"><a href="#about"><span>Hotel</span></a><a href="#catalog"><span>Rooms</span></a><a href="#gallery"><span>Gallery</span></a><a href="#faq"><span>FAQ</span></a><a href="#contact"><span>Booking</span></a></nav>
 <button class="burger" id="burger" type="button" aria-label="Menu"><span></span><span></span><span></span></button></div></header>
@@ -99,6 +137,8 @@ footer h3{margin-bottom:16px;color:#fff}footer a{display:block;padding:5px 0;opa
  <label><span>Subject</span><select name="Subject"><option>Standard Single</option><option>Deluxe Double</option><option>Twin Room</option><option>Family Room</option></select></label>
  <label class="full"><span>Message</span><textarea name="Message" rows="4" placeholder="Tell us what you need"></textarea></label>
  <button class="btn btn-p full" type="submit"><span>Send via WhatsApp</span></button></form></div></div></section></main>
+
+<section data-catalog-map style="padding:56px 20px;max-width:1100px;margin:0 auto"><h2 style="text-align:center;margin:0 0 20px;font-size:1.6rem">Find Us</h2><iframe title="Find Us" src="https://www.google.com/maps?q=428%20Main%20Street%2C%20Columbus%2C%20OH%2043215&output=embed" width="100%" height="320" style="border:0;width:100%;height:320px;border-radius:16px;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></section>
 <footer class="std-footer"><div class="wrap"><div class="fgrid"><div><h3><span>Padma Residency</span></h3><p><span>Columbus's affordable business hotel — clean rooms, honest prices.</span></p><p style="margin-top:14px"><span>428 Main Street, Columbus, OH 43215</span></p></div>
 <div><h3><span>Quick Links</span></h3><a href="#about"><span>Hotel</span></a><a href="#catalog"><span>Rooms</span></a><a href="#gallery"><span>Gallery</span></a><a href="#faq"><span>FAQ</span></a><a href="#contact"><span>Booking</span></a></div>
 <div><h3><span>Contact</span></h3><a href="https://wa.me/15552148790?text=Hello%2C%20I%20would%20like%20to%20book%20a%20room%20at%20Padma%20Residency." target="_blank" rel="noopener">WhatsApp: (555) 214-8790</a><a href="tel:+15552148790"><span>Call</span>: (555) 214-8790</a><a href="https://www.facebook.com/yourpage" target="_blank" rel="noopener">Facebook</a></div></div></div>
@@ -139,5 +179,5 @@ if(viewer){const cube=$('#cube');let ang=-18,vel=0,drag=false,lastX=0,auto=true;
  viewer.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-lastX;lastX=e.clientX;ang+=dx*.35;vel=Math.max(-6,Math.min(6,dx*.35));draw()});
  const end=()=>drag=false;viewer.addEventListener('pointerup',end);viewer.addEventListener('pointercancel',end);
  (function loop(){if(!drag){ang+=auto?.12:vel;vel*=.94;draw()}requestAnimationFrame(loop)})();draw()}
-</script><style id="std-fixes">.mq-track,.track,.mtrack,.marquee-track{animation-duration:40s!important;animation-play-state:running!important}@media (prefers-reduced-motion:reduce){.mq-track,.track,.mtrack,.marquee-track{animation:none!important}}.wa-float-std{position:fixed!important;right:20px!important;bottom:20px!important;width:56px!important;height:56px!important;border-radius:50%!important;background:#25D366!important;box-shadow:0 6px 20px rgba(0,0,0,.25)!important;z-index:999!important;display:grid!important;place-items:center!important;padding:0!important;margin:0!important;border:0!important;text-decoration:none!important}.wa-float-std svg{width:30px!important;height:30px!important;display:block!important;fill:#fff!important;color:#fff!important}.std-footer{border-top:3px solid #17557f!important}.std-pad-t{padding-top:64px!important}.std-pad-b{padding-bottom:64px!important}@media(max-width:760px){.std-pad-t{padding-top:48px!important}.std-pad-b{padding-bottom:48px!important}}</style><script>/*en-attr-fix*/(function(){function ap(){var l='en';document.querySelectorAll('[data-bn-ph]').forEach(function(e){e.placeholder=l==='bn'?e.dataset.bnPh:e.dataset.enPh});document.querySelectorAll('[data-bn-aria]').forEach(function(e){e.setAttribute('aria-label',l==='bn'?e.dataset.bnAria:e.dataset.enAria)});document.querySelectorAll('[data-bn-alt]').forEach(function(e){e.alt=l==='bn'?e.dataset.bnAlt:e.dataset.enAlt})}new MutationObserver(ap).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});ap();})();</script>
+</script><style id="std-fixes">.mq-track,.track,.mtrack,.marquee-track{animation-duration:40s!important;animation-play-state:running!important}@media (prefers-reduced-motion:reduce){.mq-track,.track,.mtrack,.marquee-track{animation-play-state:running!important}}.wa-float-std{position:fixed!important;right:20px!important;bottom:20px!important;width:56px!important;height:56px!important;border-radius:50%!important;background:#25D366!important;box-shadow:0 6px 20px rgba(0,0,0,.25)!important;z-index:999!important;display:grid!important;place-items:center!important;padding:0!important;margin:0!important;border:0!important;text-decoration:none!important}.wa-float-std svg{width:30px!important;height:30px!important;display:block!important;fill:#fff!important;color:#fff!important}.std-footer{border-top:3px solid #17557f!important}.std-pad-t{padding-top:64px!important}.std-pad-b{padding-bottom:64px!important}@media(max-width:760px){.std-pad-t{padding-top:48px!important}.std-pad-b{padding-bottom:48px!important}}</style><script>/*en-attr-fix*/(function(){function ap(){var l='en';document.querySelectorAll('[data-bn-ph]').forEach(function(e){e.placeholder=l==='bn'?e.dataset.bnPh:e.dataset.enPh});document.querySelectorAll('[data-bn-aria]').forEach(function(e){e.setAttribute('aria-label',l==='bn'?e.dataset.bnAria:e.dataset.enAria)});document.querySelectorAll('[data-bn-alt]').forEach(function(e){e.alt=l==='bn'?e.dataset.bnAlt:e.dataset.enAlt})}new MutationObserver(ap).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});ap();})();</script>
 <a href="../" aria-label="Back to Catalog" style="position:fixed;left:14px;bottom:16px;z-index:9999;background:#0e4d3a;color:#fff;text-decoration:none;font-family:'Hind Siliguri',sans-serif;font-weight:700;font-size:14px;padding:10px 16px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.28)">← Back to Catalog</a></body></html>

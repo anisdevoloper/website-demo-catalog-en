@@ -44,7 +44,7 @@ h2.sec{font-size:clamp(28px,4vw,42px);margin:8px 0 14px}.lead{color:#55665f;max-
 .mtrack{display:flex;gap:48px;width:max-content;animation:mq 34s linear infinite;font-weight:600;white-space:nowrap}
 .marquee:hover .mtrack{animation-play-state:running}
 @keyframes mq{from{transform:translateX(-50%)}to{transform:translateX(0)}}
-@media(prefers-reduced-motion:reduce){.mtrack{animation:none}}
+@media(prefers-reduced-motion:reduce){.mtrack{animation-play-state:running}}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:-6px}
 .stat{background:#ffffff;border:1px solid #dde8dc;border-radius:14px;padding:26px;text-align:center}
 .stat b{font-size:34px;color:#073b3a;display:block}.stat span{color:#55665f;font-size:14px}
@@ -102,7 +102,45 @@ nav.main.open{display:flex}.burger{display:block}.lang{margin-left:0}
 /* layout variant 6 for driving-standard */
 section{padding-top:110px!important;padding-bottom:110px!important}.card{border-radius:20px!important;box-shadow:none!important;border:1px solid rgba(0,0,0,.08)}.btn{border-radius:999px!important;padding-left:34px!important;padding-right:34px!important}
 </style>
-</head><body>
+<style>/* mobile-header-fix */
+@media(max-width:900px){
+header .hbar,header .bar,header .hwrap,header .head-row,header.site>.wrap,header>.wrap.nav{display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:11px!important;padding-right:16px!important;box-sizing:border-box!important}
+header .nav,.pnav{display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:11px!important;box-sizing:border-box!important}
+header .nav{width:100%!important}
+header .logo,.pnav .logo{order:1!important;margin-left:0!important;margin-right:auto!important;min-width:0!important;flex:0 1 auto!important}
+header .logo b{overflow:hidden;text-overflow:ellipsis}
+header .head-right,header .hbtns,.pnav-actions{order:2!important;margin-left:auto!important;margin-right:0!important;display:flex!important;align-items:center!important;gap:11px!important;flex:none!important}
+header .lang,header .lang-toggle,header .lang-switch,header .lang-btn,header #langBtn,header .pill#langB,.pnav .lang-toggle{order:2!important;margin-left:0!important;margin-right:0!important;flex:none!important}
+header .lang,header .lang-toggle,header .lang-switch{display:inline-flex!important;align-items:stretch!important}
+header .cartbtn,header .cart-btn,header .cartb,header #cartBtn{order:3!important;margin-left:0!important;margin-right:0!important;flex:none!important}
+header .hcta,header .callbtn,header .head-call,header .header-cta,header .header-call{order:3!important;margin-left:0!important;margin-right:0!important;flex:none!important}
+header .burger,header .menu-btn,header .menu-toggle,.pnav .hamb{order:4!important;margin-left:0!important;margin-right:0!important;flex:none!important}
+header nav.main,header .nav-links,header .mobile-nav,header .mnav,header .mobilemenu{order:5!important}
+header .lang button,header .lang-toggle button,header .lang-switch button,.pnav .lang-toggle button{padding:4px 8px!important;font-size:12px!important;min-height:26px!important;line-height:1.2!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
+header #langBtn,header .lang-btn,header .pill#langB{padding:5px 10px!important;font-size:12px!important;min-height:28px!important;line-height:1.2!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
+}
+</style>
+<style>/* mobile-overflow-fix */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+img,video,iframe,canvas,svg,table{max-width:100%}
+@media (max-width:767px){
+*,*::before,*::after{box-sizing:border-box}
+body{position:relative;width:100%}
+img,video{height:auto}
+iframe{width:100%}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+pre{overflow-x:auto;max-width:100%}
+main,section,footer{max-width:100%;overflow-x:clip}
+div,section,article,aside,li,form,fieldset{min-width:0}
+.marquee,.ticker,.marquee-wrap,.ticker-wrap{overflow:hidden;max-width:100%}
+[class*="drawer"],[class*="modal"],[class*="popup"],[class*="dialog"]{max-width:100vw}
+form{grid-template-columns:1fr!important}
+form>*{grid-column:1/-1!important;min-width:0;max-width:100%}
+form input,form select,form textarea{width:100%!important;max-width:100%;box-sizing:border-box;font-size:16px}
+form label{display:block}
+.form-row,.field-row,.form-grid,.fields,.checkout-grid,.order-grid{grid-template-columns:1fr!important}
+}
+</style></head><body>
 <header><div class="hbar"><a class="logo" href="#top"><span class="mark">R</span>
 <span><b>RoadMaster Driving Institute</b><small><span>Columbus, OH Columbus, OH</span></small></span></a>
 <button class="burger" id="burger" aria-expanded="false" aria-label="Menu">☰</button>
@@ -206,6 +244,8 @@ section{padding-top:110px!important;padding-bottom:110px!important}.card{border-
 <div><label><span>Anything else?</span></label><textarea id="fMsg" rows="3"></textarea></div>
 <button class="btn" type="submit" style="justify-content:center"><span>Send booking on WhatsApp</span></button>
 </form></div></section></main>
+
+<section data-catalog-map style="padding:56px 20px;max-width:1100px;margin:0 auto"><h2 style="text-align:center;margin:0 0 20px;font-size:1.6rem">Find Us</h2><iframe title="Find Us" src="https://www.google.com/maps?q=428%20Main%20Street%2C%20Columbus%2C%20OH%2043215&output=embed" width="100%" height="320" style="border:0;width:100%;height:320px;border-radius:16px;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></section>
 <footer class="std-footer"><div class="wrap"><div class="fgrid">
 <div><h4>RoadMaster Driving Institute</h4>
 <p><span>The whole road to your license, in one place</span></p><p><span>Columbus, OH Columbus, OH</span></p></div>
@@ -253,4 +293,4 @@ if(tour){const im=tour.querySelector('img');let x=-30,drag=false,sx=0,auto=true;
  tour.addEventListener('pointerup',()=>drag=false);
  window.addEventListener('resize',apply);apply();tick();
  tour.querySelectorAll('.dot').forEach(d=>d.addEventListener('click',ev=>{ev.stopPropagation();alert(d.dataset[lang])}));}
-</script><style id="std-fixes">.mq-track,.track,.mtrack,.marquee-track{animation-duration:40s!important;animation-play-state:running!important}@media (prefers-reduced-motion:reduce){.mq-track,.track,.mtrack,.marquee-track{animation:none!important}}.wa-float-std{position:fixed!important;right:20px!important;bottom:20px!important;width:56px!important;height:56px!important;border-radius:50%!important;background:#25D366!important;box-shadow:0 6px 20px rgba(0,0,0,.25)!important;z-index:999!important;display:grid!important;place-items:center!important;padding:0!important;margin:0!important;border:0!important;text-decoration:none!important}.wa-float-std svg{width:30px!important;height:30px!important;display:block!important;fill:#fff!important;color:#fff!important}.std-footer{border-top:3px solid #c9a227!important}.std-pad-t{padding-top:64px!important}.std-pad-b{padding-bottom:64px!important}@media(max-width:760px){.std-pad-t{padding-top:48px!important}.std-pad-b{padding-bottom:48px!important}}</style><a href="../" aria-label="Back to Catalog" style="position:fixed;left:14px;bottom:16px;z-index:9999;background:#0e4d3a;color:#fff;text-decoration:none;font-family:'Hind Siliguri',sans-serif;font-weight:700;font-size:14px;padding:10px 16px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.28)">← Back to Catalog</a></body></html>
+</script><style id="std-fixes">.mq-track,.track,.mtrack,.marquee-track{animation-duration:40s!important;animation-play-state:running!important}@media (prefers-reduced-motion:reduce){.mq-track,.track,.mtrack,.marquee-track{animation-play-state:running!important}}.wa-float-std{position:fixed!important;right:20px!important;bottom:20px!important;width:56px!important;height:56px!important;border-radius:50%!important;background:#25D366!important;box-shadow:0 6px 20px rgba(0,0,0,.25)!important;z-index:999!important;display:grid!important;place-items:center!important;padding:0!important;margin:0!important;border:0!important;text-decoration:none!important}.wa-float-std svg{width:30px!important;height:30px!important;display:block!important;fill:#fff!important;color:#fff!important}.std-footer{border-top:3px solid #c9a227!important}.std-pad-t{padding-top:64px!important}.std-pad-b{padding-bottom:64px!important}@media(max-width:760px){.std-pad-t{padding-top:48px!important}.std-pad-b{padding-bottom:48px!important}}</style><a href="../" aria-label="Back to Catalog" style="position:fixed;left:14px;bottom:16px;z-index:9999;background:#0e4d3a;color:#fff;text-decoration:none;font-family:'Hind Siliguri',sans-serif;font-weight:700;font-size:14px;padding:10px 16px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.28)">← Back to Catalog</a></body></html>
