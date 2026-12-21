@@ -70,7 +70,7 @@ nav.main a:hover{color:var(--brand)}
 @keyframes mq{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 .marquee .item{display:flex;align-items:center;gap:26px;padding-right:26px;font-weight:600;font-size:16.5px;white-space:nowrap}
 .marquee .dot{color:var(--accent);font-size:19px}
-@media(prefers-reduced-motion:reduce){.marquee .track{animation:none}.hero video{display:none}}
+@media(prefers-reduced-motion:reduce){.marquee .track{animation-play-state:running}.hero video{display:none}}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .about-imgs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .about-imgs img{border-radius:var(--radius);width:100%;height:100%;object-fit:cover}
@@ -172,7 +172,45 @@ footer.site p{color:#cdbd9c;font-size:15.5px}
 /* layout variant 3 for restaurant-basic */
 section h2{font-size:clamp(2rem,4.6vw,3.4rem)!important;line-height:1.08}.card{border-radius:18px!important;box-shadow:0 18px 44px rgba(0,0,0,.10)}.btn{border-radius:14px!important}
 </style>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23b3402a%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2744%27%20font-size%3D%2734%27%20text-anchor%3D%27middle%27%20fill%3D%27%23fff%27%20font-family%3D%27sans-serif%27%20font-weight%3D%27700%27%3E%E0%A6%AD%3C/text%3E%3C/svg%3E"></head>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%23b3402a%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2744%27%20font-size%3D%2734%27%20text-anchor%3D%27middle%27%20fill%3D%27%23fff%27%20font-family%3D%27sans-serif%27%20font-weight%3D%27700%27%3E%E0%A6%AD%3C/text%3E%3C/svg%3E"><style>/* mobile-header-fix */
+@media(max-width:1020px){
+header .hbar,header .bar,header .hwrap,header .head-row,header.site>.wrap,header>.wrap.nav{display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:11px!important;padding-right:16px!important;box-sizing:border-box!important}
+header .nav,.pnav{display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:11px!important;box-sizing:border-box!important}
+header .nav{width:100%!important}
+header .logo,.pnav .logo{order:1!important;margin-left:0!important;margin-right:auto!important;min-width:0!important;flex:0 1 auto!important}
+header .logo b{overflow:hidden;text-overflow:ellipsis}
+header .head-right,header .hbtns,.pnav-actions{order:2!important;margin-left:auto!important;margin-right:0!important;display:flex!important;align-items:center!important;gap:11px!important;flex:none!important}
+header .lang,header .lang-toggle,header .lang-switch,header .lang-btn,header #langBtn,header .pill#langB,.pnav .lang-toggle{order:2!important;margin-left:0!important;margin-right:0!important;flex:none!important}
+header .lang,header .lang-toggle,header .lang-switch{display:inline-flex!important;align-items:stretch!important}
+header .cartbtn,header .cart-btn,header .cartb,header #cartBtn{order:3!important;margin-left:0!important;margin-right:0!important;flex:none!important}
+header .hcta,header .callbtn,header .head-call,header .header-cta,header .header-call{order:3!important;margin-left:0!important;margin-right:0!important;flex:none!important}
+header .burger,header .menu-btn,header .menu-toggle,.pnav .hamb{order:4!important;margin-left:0!important;margin-right:0!important;flex:none!important}
+header nav.main,header .nav-links,header .mobile-nav,header .mnav,header .mobilemenu{order:5!important}
+header .lang button,header .lang-toggle button,header .lang-switch button,.pnav .lang-toggle button{padding:4px 8px!important;font-size:12px!important;min-height:26px!important;line-height:1.2!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
+header #langBtn,header .lang-btn,header .pill#langB{padding:5px 10px!important;font-size:12px!important;min-height:28px!important;line-height:1.2!important;display:inline-flex!important;align-items:center!important;justify-content:center!important}
+}
+</style>
+<style>/* mobile-overflow-fix */
+html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}
+img,video,iframe,canvas,svg,table{max-width:100%}
+@media (max-width:767px){
+*,*::before,*::after{box-sizing:border-box}
+body{position:relative;width:100%}
+img,video{height:auto}
+iframe{width:100%}
+table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+pre{overflow-x:auto;max-width:100%}
+main,section,footer{max-width:100%;overflow-x:clip}
+div,section,article,aside,li,form,fieldset{min-width:0}
+.marquee,.ticker,.marquee-wrap,.ticker-wrap{overflow:hidden;max-width:100%}
+[class*="drawer"],[class*="modal"],[class*="popup"],[class*="dialog"]{max-width:100vw}
+form{grid-template-columns:1fr!important}
+form>*{grid-column:1/-1!important;min-width:0;max-width:100%}
+form input,form select,form textarea{width:100%!important;max-width:100%;box-sizing:border-box;font-size:16px}
+form label{display:block}
+.form-row,.field-row,.form-grid,.fields,.checkout-grid,.order-grid{grid-template-columns:1fr!important}
+}
+</style></head>
 <body>
 <header class="site"><div class="bar">
 <a class="logo" href="#home"><span class="mark">B</span><span><span class="name"><span>Bhaat Ghar</span></span><br><span class="sub"><span>Homestyle Bengali Food</span></span></span></a>
@@ -248,6 +286,8 @@ section h2{font-size:clamp(2rem,4.6vw,3.4rem)!important;line-height:1.08}.card{b
 <div class="card reveal"><h3>📞 <span>Orders & Booking</span></h3>
 <p><span>Call</span>: <a href="tel:+15552148790"><b>(555) 214-8790</b></a><br>WhatsApp: <a href="https://wa.me/15552148790" target="_blank" rel="noopener"><b>(555) 214-8790</b></a></p></div>
 </div></div></section>
+
+<section data-catalog-map style="padding:56px 20px;max-width:1100px;margin:0 auto"><h2 style="text-align:center;margin:0 0 20px;font-size:1.6rem">Find Us</h2><iframe title="Find Us" src="https://www.google.com/maps?q=428%20Main%20Street%2C%20Columbus%2C%20OH%2043215&output=embed" width="100%" height="320" style="border:0;width:100%;height:320px;border-radius:16px;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></section>
 <footer class="site std-footer"><div class="wrap">
 <div class="cols">
 <div><h4><span>Bhaat Ghar</span></h4><p><span>Homestyle Bengali food at honest prices — rice, biryani, kebab and sweets under one roof.</span></p></div>
@@ -260,7 +300,9 @@ section h2{font-size:clamp(2rem,4.6vw,3.4rem)!important;line-height:1.08}.card{b
 <p style="margin-top:14px"><a class="btn accent" href="#book" style="padding:10px 24px"><span>Book a Table</span></a></p></div>
 </div>
 <div class="copy">© <span id="year">2026</span> <span>Bhaat Ghar</span> · <span>All rights reserved</span></div>
-</div></footer>
+</div>
+<p data-catalog-fb style="text-align:center;margin:14px 0"><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></p>
+</footer>
 <a class="wa-float-std" href="https://wa.me/15552148790?text=Hello%20Bhaat%20Ghar%2C%20I%20want%20to%20order" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.074-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg></a>
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer" aria-label="cart">
@@ -346,5 +388,5 @@ if(tb){var ti=document.getElementById('tourImg'),drag=false,sx=0,ox=0,tx=0;
  window.addEventListener('resize',clamp);}
 renderCart();
 </script>
-<style id="std-fixes">.mq-track,.track,.mtrack,.marquee-track{animation-duration:40s!important;animation-play-state:running!important}@media (prefers-reduced-motion:reduce){.mq-track,.track,.mtrack,.marquee-track{animation:none!important}}.wa-float-std{position:fixed!important;right:20px!important;bottom:20px!important;width:56px!important;height:56px!important;border-radius:50%!important;background:#25D366!important;box-shadow:0 6px 20px rgba(0,0,0,.25)!important;z-index:999!important;display:grid!important;place-items:center!important;padding:0!important;margin:0!important;border:0!important;text-decoration:none!important}.wa-float-std svg{width:30px!important;height:30px!important;display:block!important;fill:#fff!important;color:#fff!important}.std-footer{border-top:3px solid #b3402a!important}.std-pad-t{padding-top:64px!important}.std-pad-b{padding-bottom:64px!important}@media(max-width:760px){.std-pad-t{padding-top:48px!important}.std-pad-b{padding-bottom:48px!important}}nav.main{gap:18px!important}nav.main a{white-space:nowrap}@media(max-width:1120px){nav.main{gap:14px!important;font-size:.9rem!important}}</style><a href="../" aria-label="Back to Catalog" style="position:fixed;left:14px;bottom:16px;z-index:9999;background:#0e4d3a;color:#fff;text-decoration:none;font-family:'Hind Siliguri',sans-serif;font-weight:700;font-size:14px;padding:10px 16px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.28)">← Back to Catalog</a></body>
+<style id="std-fixes">.mq-track,.track,.mtrack,.marquee-track{animation-duration:40s!important;animation-play-state:running!important}@media (prefers-reduced-motion:reduce){.mq-track,.track,.mtrack,.marquee-track{animation-play-state:running!important}}.wa-float-std{position:fixed!important;right:20px!important;bottom:20px!important;width:56px!important;height:56px!important;border-radius:50%!important;background:#25D366!important;box-shadow:0 6px 20px rgba(0,0,0,.25)!important;z-index:999!important;display:grid!important;place-items:center!important;padding:0!important;margin:0!important;border:0!important;text-decoration:none!important}.wa-float-std svg{width:30px!important;height:30px!important;display:block!important;fill:#fff!important;color:#fff!important}.std-footer{border-top:3px solid #b3402a!important}.std-pad-t{padding-top:64px!important}.std-pad-b{padding-bottom:64px!important}@media(max-width:760px){.std-pad-t{padding-top:48px!important}.std-pad-b{padding-bottom:48px!important}}nav.main{gap:18px!important}nav.main a{white-space:nowrap}@media(max-width:1120px){nav.main{gap:14px!important;font-size:.9rem!important}}</style><a href="../" aria-label="Back to Catalog" style="position:fixed;left:14px;bottom:16px;z-index:9999;background:#0e4d3a;color:#fff;text-decoration:none;font-family:'Hind Siliguri',sans-serif;font-weight:700;font-size:14px;padding:10px 16px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.28)">← Back to Catalog</a></body>
 </html>
