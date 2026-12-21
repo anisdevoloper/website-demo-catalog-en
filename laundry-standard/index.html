@@ -476,9 +476,9 @@ document.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',(
 [kgEl,svcEl,expEl].forEach(e=>e.addEventListener('input',calc));
 function money(n){return ' $'+Math.round(n).toLocaleString('en-US')}
 let lastCalc={total:0,lines:[]};
-function calc(){const lb=parseFloat(kgEl.value),rate=RATES[svcEl.value];
+function calc(){const kg=parseFloat(kgEl.value)||0,rate=RATES[svcEl.value];
  document.getElementById('kgVal').textContent=kg.toFixed(1)+' lb';
- const lbCost=kg*rate;
+ const kgCost=kg*rate;
  const itemCost=counts.shirt*RATES.iron+counts.dress*RATES.dress+counts.suit*RATES.suit+counts.blanket*RATES.blanket;
  let sub=kgCost+itemCost;const exp=expEl.checked?sub*0.5:0;sub+=exp;
  const fee=(sub>=FREE_ABOVE||sub===0)?0:PICKUP_FEE;const total=sub+fee;const t=T[LANG];
