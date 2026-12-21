@@ -888,8 +888,8 @@ function applyLang(l){
   });
   document.querySelectorAll(".order-btn").forEach(function(btn){ btn._setHref(); });
 }
-document.getElementById("langBn").addEventListener("click", function(){ applyLang("bn"); });
-document.getElementById("langEn").addEventListener("click", function(){ applyLang("en"); });
+document.getElementById("langBn")?.addEventListener("click", function(){ applyLang("bn"); });
+document.getElementById("langEn")?.addEventListener("click", function(){ applyLang("en"); });
 
 /* click-fix: explicit smooth scroll for in-page links (works even where hash navigation is blocked in previews) */
 document.querySelectorAll('a[href^="#"]').forEach(function(a){
