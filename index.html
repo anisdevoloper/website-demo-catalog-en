@@ -50,7 +50,17 @@ html,body{overflow-x:clip}
 .mnav a{display:block;color:#fff;text-decoration:none;font-weight:600;padding:11px 4px;border-bottom:1px solid rgba(255,255,255,.12)}
 .mnav a:last-child{border-bottom:0}
 @media(max-width:900px){.burger{display:block}}
-</style><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%230e4d3a%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2744%27%20font-size%3D%2734%27%20text-anchor%3D%27middle%27%20fill%3D%27%23fff%27%20font-family%3D%27sans-serif%27%20font-weight%3D%27700%27%3E%E0%A6%93%3C/text%3E%3C/svg%3E"></head><body>
+</style><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%230e4d3a%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2744%27%20font-size%3D%2734%27%20text-anchor%3D%27middle%27%20fill%3D%27%23fff%27%20font-family%3D%27sans-serif%27%20font-weight%3D%27700%27%3E%E0%A6%93%3C/text%3E%3C/svg%3E"><style id="en-catalog-card-size-fix">
+/* Desktop card/image size locked to Bangla catalog: container 1240px, 3 columns, 16/10 thumbs */
+@media(min-width:901px){
+ main{max-width:1240px!important;margin:auto!important;padding:10px 20px 70px!important}
+ .grid{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:22px!important}
+ .card{width:auto!important;max-width:none!important}
+ .thumb{position:relative!important;aspect-ratio:16/10!important;height:auto!important;overflow:hidden!important}
+ .thumb img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:top!important;display:block!important}
+}
+</style>
+</head><body>
 <header><div class="hwrap"><div class="logo"><div class="mark">W</div>
 <div><b>Website Demo Catalog</b><small>Ready-made designs for your business</small></div></div>
 <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button><div class="hbtns"><a href="tel:+15552148790">Call: (555) 214-8790</a>
