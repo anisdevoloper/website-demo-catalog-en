@@ -286,7 +286,7 @@ form input,form select,form textarea{width:100%!important;max-width:100%;box-siz
 form label{display:block}
 .form-row,.field-row,.form-grid,.fields,.checkout-grid,.order-grid{grid-template-columns:1fr!important}
 }
-</style></head>
+</style><style>/* mobile table fit */@media(max-width:640px){table,table.routine{min-width:0!important;width:100%}th,td{padding:10px 8px!important;font-size:13px;overflow-wrap:break-word}}</style></head>
 <body data-layout="card" id="top">
 <header class="site"><div class="hbar">
 <a class="logo" href="#top"><span class="mark"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M26 8h12v18h18v12H38v18H26V38H8V26h18z"/></svg></span><span><b><span>Seba Pharmacy</span></b><small><span>Pharmacy & Healthcare · Grandview Heights</span></small></span></a>
@@ -481,7 +481,7 @@ var openEl=document.getElementById('openText');
 if(openEl){var h=new Date().getHours(),open=h>=parseInt(openEl.dataset.from,10)&&h<parseInt(openEl.dataset.to,10);
  openEl.dataset.bn=open?openEl.dataset.openBn:openEl.dataset.closedBn;
  openEl.dataset.en=open?openEl.dataset.openEn:openEl.dataset.closedEn;
- openEl.textContent=openEl.dataset.bn;}
+ openEl.textContent=openEl.dataset.en;}
 /* reveal */
 var io=new IntersectionObserver(function(es){es.forEach(function(en){
  if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.08});
