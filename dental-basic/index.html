@@ -342,6 +342,7 @@ form label{display:block}
 
 <main id="top">
 <!-- HERO -->
+<!-- WP/Elementor section 1: rebuild as one Elementor section -->
 <section class="hero">
  <div class="wrap hero-grid">
   <div>
@@ -379,6 +380,7 @@ form label{display:block}
 <div class="strip mq" aria-hidden="true"><div class="mq-track"><div class="mq-group"><span class="mq-item"><span>Scaling</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Root Canal</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Crowns</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Implants</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Braces</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Kids' Dentistry</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Teeth Whitening</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Painless Care</span><i aria-hidden="true"></i></span></div><div class="mq-group" aria-hidden="true"><span class="mq-item"><span>Scaling</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Root Canal</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Crowns</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Implants</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Braces</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Kids' Dentistry</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Teeth Whitening</span><i aria-hidden="true"></i></span><span class="mq-item"><span>Painless Care</span><i aria-hidden="true"></i></span></div></div></div>
 
 <!-- TEASER -->
+<!-- WP/Elementor section 2: rebuild as one Elementor section -->
 <section id="teaser">
  <div class="wrap">
   <div class="sec-head reveal">
@@ -416,6 +418,7 @@ form label{display:block}
 </section>
 
 <!-- PRICE LIST -->
+<!-- WP/Elementor section 3: rebuild as one Elementor section -->
 <section id="services">
  <div class="wrap">
   <div class="sec-head reveal">
@@ -439,6 +442,7 @@ form label{display:block}
  </div>
 </section>
 <!-- DOCTOR -->
+<!-- WP/Elementor section 4: rebuild as one Elementor section -->
 <section id="doctor">
  <div class="wrap doc-grid">
   <div class="doc-visual reveal">
@@ -462,6 +466,7 @@ form label{display:block}
 </section>
 
 <!-- WHY -->
+<!-- WP/Elementor section 5: rebuild as one Elementor section -->
 <section id="gallery">
  <div class="wrap">
   <div class="sec-head reveal">
@@ -479,6 +484,7 @@ form label{display:block}
 </section>
 
 <!-- GALLERY -->
+<!-- WP/Elementor section 6: rebuild as one Elementor section -->
 <section id="reviews">
  <div class="wrap">
   <div class="sec-head center reveal">
@@ -503,6 +509,7 @@ form label{display:block}
 </section>
 
 <!-- REVIEWS -->
+<!-- WP/Elementor section 7: rebuild as one Elementor section -->
 <section id="faq">
  <div class="wrap">
   <div class="sec-head center reveal">
@@ -520,6 +527,7 @@ form label{display:block}
 </section>
 
 <!-- FAQ -->
+<!-- WP/Elementor section 8: rebuild as one Elementor section -->
 <section id="why">
  <div class="wrap">
   <div class="sec-head reveal">
@@ -536,6 +544,7 @@ form label{display:block}
  </div>
 </section>
 <!-- APPOINTMENT -->
+<!-- WP/Elementor section 9: rebuild as one Elementor section -->
 <section id="appointment">
  <div class="wrap">
   <div class="appt reveal">
@@ -591,6 +600,7 @@ form label{display:block}
 </section>
 
 <!-- CONTACT -->
+<!-- WP/Elementor section 10: rebuild as one Elementor section -->
 <section id="contact">
  <div class="wrap">
   <div class="sec-head reveal">
@@ -625,6 +635,7 @@ form label{display:block}
 </main>
 
 
+<!-- WP/Elementor section 11: rebuild as one Elementor section -->
 <section data-catalog-map style="padding:56px 20px;max-width:1100px;margin:0 auto"><h2 style="text-align:center;margin:0 0 20px;font-size:1.6rem">Find Us</h2><iframe title="Find Us" src="https://www.google.com/maps?q=428%20Main%20Street%2C%20Columbus%2C%20OH%2043215&output=embed" width="100%" height="320" style="border:0;width:100%;height:320px;border-radius:16px;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></section>
 <footer class="std-footer">
  <div class="wrap">
@@ -909,5 +920,33 @@ form.addEventListener('submit',function(e){
  setTimeout(function(){typing.remove();addMsg(T[curLang()].reply,'bot');},900);
 });
 })();
-</script></body>
+</script>
+<style id="fix5">
+/* fix5: trending e-commerce visual, tier-distinct buttons/hero, unbroken cards */
+.reveal,.rv,[data-reveal],.fade-up{opacity:1!important;transform:none!important;visibility:visible!important}
+article.card,article.pcard,article.dish,.pcard{height:100%!important;display:flex!important;flex-direction:column!important;align-self:stretch!important;margin-top:0!important}
+article.card img,article.pcard img,article.dish img,.pcard img{width:100%!important;height:210px!important;object-fit:cover!important;object-position:center!important;flex:none}
+.grid,.cards,.menu-grid,.product-grid,.treat-grid{align-items:stretch!important}.treat-grid>*,.cards>*,.grid>*{transform:none!important;margin-top:0!important;align-self:stretch!important}
+.btn,a.btn,button.btn,.cta-row a,.hero .btn{border-radius:10px!important}
+.hero{border-bottom:5px solid #0f766e}
+.hero img{border-radius:18px!important}
+section{scroll-margin-top:90px}.tease,.rev{margin-top:0!important}
+@media(max-width:640px){article.card img,article.pcard img,article.dish img,.pcard img{height:180px!important}}
+</style>
+<script id="fix5-js">
+(function(){
+ var DICT={};
+ function apply(l){document.querySelectorAll('span,div,a,p,li,option').forEach(function(e){if(e.children.length===0){var t=e.textContent.trim();if(l==='en'&&DICT[t]){e.dataset.fix5bn=t;e.textContent=DICT[t];}else if(l==='bn'&&e.dataset.fix5bn){e.textContent=e.dataset.fix5bn;}}});
+  document.querySelectorAll('[data-bn][data-en]').forEach(function(e){if(e.children.length===0)e.textContent=l==='bn'?e.dataset.bn:e.dataset.en;});}
+ document.addEventListener('click',function(ev){
+  var b=ev.target.closest('#langEn,#langBn,#langBtn,.langbtn,[data-lang]');
+  if(!b)return;
+  setTimeout(function(){var l=document.documentElement.lang||'bn';apply(l);
+   document.querySelectorAll('h3').forEach(function(h){if(/রিটার্ন|return facility/i.test(h.textContent)&&h.textContent.indexOf('↩')<0)h.textContent='↩ '+h.textContent;});
+  },60);
+ },true);
+ document.querySelectorAll('h3').forEach(function(h){if(/রিটার্ন সুবিধা|return facility/i.test(h.textContent)&&h.textContent.indexOf('↩')<0)h.textContent='↩ '+h.textContent;});
+})();
+</script>
+</body>
 </html>
