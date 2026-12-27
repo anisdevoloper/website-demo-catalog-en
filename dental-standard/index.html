@@ -286,7 +286,15 @@ form input,form select,form textarea{width:100%!important;max-width:100%;box-siz
 form label{display:block}
 .form-row,.field-row,.form-grid,.fields,.checkout-grid,.order-grid{grid-template-columns:1fr!important}
 }
-</style></head>
+</style>
+<style id="fix6-cta-photo">
+/* fix6: header CTA contrast + reveal photos always visible */
+.reveal,.rv{opacity:1!important;transform:none!important}
+header .hcta,header .btn-p{color:#fff!important}
+header .callbtn{color:#fff!important}
+header .burger:empty::before{content:"\2630";font-size:20px;line-height:1}
+</style>
+</head>
 <body data-layout="split" id="top">
 <header class="site"><div class="hbar">
 <a class="logo" href="#top"><span class="mark"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 12c-4-3-13-4-16 3-2 5 1 9 2 14 1 6 2 15 5 15 3 0 3-9 9-9s6 9 9 9c3 0 4-9 5-15 1-5 4-9 2-14-3-7-12-6-16-3z"/></svg></span><span><b><span>Mukto Dental Studio</span></b><small><span>Dental Studio · Columbus, OH</span></small></span></a>
@@ -381,7 +389,7 @@ form label{display:block}
 <li><a href="tel:+15552148790"><span>Call: (555) 214-8790</span></a></li>
 <li><a target="_blank" rel="noopener" href="https://wa.me/15552148790">WhatsApp: (555) 214-8790</a></li>
 <li><span>Every day 10 AM – 9 PM</span></li>
-<li><a target="_blank" rel="noopener" href="https://www.facebook.com/yourpage">Facebook</a></li>
+
 </ul></div></div>
 <div class="copy">© <span id="year" class="num">2026</span> <span>Mukto Dental Studio · All rights reserved</span></div>
 </div></footer>
