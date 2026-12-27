@@ -161,7 +161,15 @@ form input,form select,form textarea{width:100%!important;max-width:100%;box-siz
 form label{display:block}
 .form-row,.field-row,.form-grid,.fields,.checkout-grid,.order-grid{grid-template-columns:1fr!important}
 }
-</style></head><body>
+</style>
+<style id="fix6-cta-photo">
+/* fix6: header CTA contrast + reveal photos always visible */
+.reveal,.rv{opacity:1!important;transform:none!important}
+header .hcta,header .btn-p{color:#fff!important}
+header .callbtn{color:#fff!important}
+header .burger:empty::before{content:"\2630";font-size:20px;line-height:1}
+</style>
+</head><body>
 <div class="head">
 <div class="topbar"><div class="wrap">
 <span class="addr"> 428 Main Street, Columbus, OH 43215</span>
@@ -328,7 +336,7 @@ form label{display:block}
 <li> 428 Main Street, Columbus, OH 43215</li>
 <li> <a href="tel:+15552148790">(555) 214-8790</a></li>
 <li>WhatsApp: <a href="https://wa.me/15552148790" target="_blank" rel="noopener">(555) 214-8790</a></li>
-<li> Daily 9 AM – 9 PM</li><li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+<li> Daily 9 AM – 9 PM</li></ul></div>
 </div>
 <div class="copy">© 2026 <span>Tufan Bikes</span>. <span>All rights reserved.</span></div>
 </div>
