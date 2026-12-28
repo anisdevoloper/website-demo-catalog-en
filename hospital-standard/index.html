@@ -367,7 +367,42 @@ form input,form select,form textarea{width:100%!important;max-width:100%;box-siz
 form label{display:block}
 .form-row,.field-row,.form-grid,.fields,.checkout-grid,.order-grid{grid-template-columns:1fr!important}
 }
-</style><style>/* faq question fix */.faq-q span:first-child{width:auto;height:auto;border-radius:0;background:none;display:block;flex:1;text-align:left}</style></head>
+</style><style>/* faq question fix */.faq-q span:first-child{width:auto;height:auto;border-radius:0;background:none;display:block;flex:1;text-align:left}</style>
+<style id="fix9css">
+.fix9tool,.fix9tips{padding:56px 20px}
+.fix9wrap{max-width:860px;margin:0 auto}
+.fix9tool h2,.fix9tips h2{margin:0 0 10px}
+.fix9intro{opacity:.85;margin:0 0 20px;line-height:1.6}
+.fix9sel{width:100%;max-width:520px;min-height:52px;font-size:16px;padding:12px 14px;border-radius:12px;border:1.5px solid rgba(0,0,0,.25);background:#fff;color:#111}
+.fix9chips{display:flex;flex-wrap:wrap;gap:10px}
+.fix9chip{min-height:48px;padding:12px 20px;border-radius:999px;border:1.5px solid rgba(0,0,0,.3);background:#fff;color:#111;font-size:15px;cursor:pointer}
+.fix9chip.on{background:#111;color:#fff}
+.fix9checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.fix9check{display:flex;gap:10px;align-items:center;min-height:52px;padding:12px 14px;border:1.5px solid rgba(0,0,0,.18);border-radius:12px;background:#fff;color:#111;cursor:pointer}
+.fix9check input{width:22px;height:22px;flex:none}
+.fix9bmi{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.fix9bmi label{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.fix9bmi input{min-height:52px;width:150px;font-size:16px;padding:10px 12px;border-radius:12px;border:1.5px solid rgba(0,0,0,.25)}
+.fix9go{min-height:52px;padding:12px 22px;border-radius:12px;border:0;background:#111;color:#fff;font-size:15px;cursor:pointer}
+.fix9out{margin-top:18px;padding:16px 18px;border-radius:14px;background:rgba(0,0,0,.05);line-height:1.65;min-height:24px}
+.fix9out:empty{display:none}
+.fix9cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.fix9btn{display:inline-flex;align-items:center;min-height:52px;padding:12px 24px;border-radius:12px;background:#111;color:#fff!important;text-decoration:none;font-weight:600}
+.fix9wa{background:#1da851}
+.fix9tips ul{line-height:1.9;padding-left:20px}
+.fix9bar{display:none}
+@media(max-width:760px){
+ body{padding-bottom:78px!important}
+ header.site,header{padding-top:6px!important;padding-bottom:6px!important}
+ h1{padding-left:2px}
+ .fix9bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#111;padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+ .fix9bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;background:#fff;color:#111!important;text-decoration:none;font-weight:700;font-size:15px}
+ .fix9bar a.fix9bar-wa{background:#1da851;color:#fff!important}
+ .fix9bar a.fix9bar-book{background:#f59e0b;color:#111!important}
+ .wa-float-std{bottom:96px!important}
+}
+header.site,header{border-bottom:4px double var(--brand,var(--teal,#0f766e))}h2{letter-spacing:0}[class*=card]{border-radius:10px}.btn,a.btn,button.btn{border-radius:10px!important}section h2{border-left:5px solid var(--accent,var(--brand,var(--teal,#0f766e)));padding-left:14px}@media(max-width:760px){h1{margin-left:6px!important}}</style>
+</head>
 <body>
 <div class="emg-strip"><div class="wrap">
   <span class="pulse" aria-hidden="true"></span>
@@ -509,7 +544,7 @@ form label{display:block}
   </div>
   <div class="reveal">
     <div class="kicker">About Us</div>
-    <h2>Big-hospital facilities, village-clinic warmth</h2>
+    <h2>Big-hospital facilities, neighborhood clinic warmth</h2>
     <p class="body" style="margin-top:14px">Arogya Hospital began as a small office in the heart of Columbus. Today it has eight departments, its own diagnostic lab, an operation theatre and 24-hour emergency care — but we still know our patients by name.</p>
     <div class="feats">
       <div class="feat"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 0 1 7-7zm0 9.5A2.5 2.5 0 1 0 12 6.5a2.5 2.5 0 0 0 0 5z"/></svg></span>
@@ -531,7 +566,7 @@ form label{display:block}
   <div class="sec-head reveal">
     <div class="kicker">Our Doctors</div>
     <h2>Doctors, office hours & fees — all upfront</h2>
-    <p>Tap the button under your doctor and an appointment request is ready on WhatsApp. Follow-up visits are half fee.</p>
+    <p>Tap the button under your doctor and an appointment request is ready on WhatsApp. Follow-up visits are offered at a reduced fee.</p>
   </div>
   <div class="doc-grid">
     <article class="doc reveal">
@@ -541,7 +576,7 @@ form label{display:block}
         <div class="deg">MD, FACP (Medicine) · <span>18 years experience</span></div>
       </div></div>
       <div class="doc-meta">
-        <div><span>Chamber</span><b>Mon–Sat, 5–9 PM</b></div>
+        <div><span>Office hours</span><b>Mon–Sat, 5–9 PM</b></div>
         <div><span>Visit fee</span><span class="fee">$140 <small>/ follow-up $75</small></span></div>
       </div>
       <a class="btn btn-plum" target="_blank" rel="noopener" href="https://wa.me/15552148790?text=Hello%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20David%20Chen%20%28Medicine%2C%20fee%20%24140%29.">Book this doctor</a>
@@ -553,7 +588,7 @@ form label{display:block}
         <div class="deg">MD, FACS (Gynecology &amp; Obs) · <span>14 years experience</span></div>
       </div></div>
       <div class="doc-meta">
-        <div><span>Chamber</span><b>Mon–Sat, 2–6 PM</b></div>
+        <div><span>Office hours</span><b>Mon–Sat, 2–6 PM</b></div>
         <div><span>Visit fee</span><span class="fee">$165 <small>/ follow-up $95</small></span></div>
       </div>
       <a class="btn btn-plum" target="_blank" rel="noopener" href="https://wa.me/15552148790?text=Hello%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20Rachel%20Kim%20%28Gynecology%2C%20fee%20%24165%29.">Book this doctor</a>
@@ -565,7 +600,7 @@ form label{display:block}
         <div class="deg">MD (Cardiology) · <span>16 years experience</span></div>
       </div></div>
       <div class="doc-meta">
-        <div><span>Chamber</span><b>Sun, Tue, Thu · 6–9 PM</b></div>
+        <div><span>Office hours</span><b>Sun, Tue, Thu · 6–9 PM</b></div>
         <div><span>Visit fee</span><span class="fee">$195 <small>/ follow-up $110</small></span></div>
       </div>
       <a class="btn btn-plum" target="_blank" rel="noopener" href="https://wa.me/15552148790?text=Hello%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20James%20Turner%20%28Cardiology%2C%20fee%20%24195%29.">Book this doctor</a>
@@ -577,7 +612,7 @@ form label{display:block}
         <div class="deg">MD, FAAP · <span>12 years experience</span></div>
       </div></div>
       <div class="doc-meta">
-        <div><span>Chamber</span><b>Mon–Sat, 4–8 PM</b></div>
+        <div><span>Office hours</span><b>Mon–Sat, 4–8 PM</b></div>
         <div><span>Visit fee</span><span class="fee">$125 <small>/ follow-up $65</small></span></div>
       </div>
       <a class="btn btn-plum" target="_blank" rel="noopener" href="https://wa.me/15552148790?text=Hello%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20Laura%20Bennett%20%28Pediatrics%2C%20fee%20%24125%29.">Book this doctor</a>
@@ -589,7 +624,7 @@ form label{display:block}
         <div class="deg">MD, FACS (Ortho) · <span>15 years experience</span></div>
       </div></div>
       <div class="doc-meta">
-        <div><span>Chamber</span><b>Sat, Mon, Wed · 7–10 PM</b></div>
+        <div><span>Office hours</span><b>Sat, Mon, Wed · 7–10 PM</b></div>
         <div><span>Visit fee</span><span class="fee">$165 <small>/ follow-up $95</small></span></div>
       </div>
       <a class="btn btn-plum" target="_blank" rel="noopener" href="https://wa.me/15552148790?text=Hello%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20Robert%20Hayes%20%28Orthopedics%2C%20fee%20%24165%29.">Book this doctor</a>
@@ -601,7 +636,7 @@ form label{display:block}
         <div class="deg">MD, FAAD · <span>10 years experience</span></div>
       </div></div>
       <div class="doc-meta">
-        <div><span>Chamber</span><b>Sun–Thu, 5–8 PM</b></div>
+        <div><span>Office hours</span><b>Sun–Thu, 5–8 PM</b></div>
         <div><span>Visit fee</span><span class="fee">$140 <small>/ follow-up $75</small></span></div>
       </div>
       <a class="btn btn-plum" target="_blank" rel="noopener" href="https://wa.me/15552148790?text=Hello%2C%20I%20would%20like%20an%20appointment%20with%20Dr.%20Emily%20Reynolds%20%28Dermatology%2C%20fee%20%24140%29.">Book this doctor</a>
@@ -678,7 +713,7 @@ form label{display:block}
     <div class="faq-item"><button class="faq-q" type="button"><span>Can I walk in without an appointment?</span><span>+</span></button>
       <div class="faq-a">Yes, but you may be at the end of the appointment. Booking on WhatsApp first means you are called at a set time — almost no waiting.</div></div>
     <div class="faq-item"><button class="faq-q" type="button"><span>How long do reports take?</span><span>+</span></button>
-      <div class="faq-a">Most blood test reports come the same day, ECG instantly. Reports are sent on WhatsApp when ready; hard copies are at reception.</div></div>
+      <div class="faq-a">Most blood test reports come the same day, ECG instantly. View your results in our secure patient portal when ready; hard copies are at reception.</div></div>
     <div class="faq-item"><button class="faq-q" type="button"><span>Is home specimen collection available?</span><span>+</span></button>
       <div class="faq-a">Yes — across Columbus, 7–10 AM. Message us the night before on WhatsApp; collection charge is $15 (free with the Family plan).</div></div>
     <div class="faq-item"><button class="faq-q" type="button"><span>How can I pay?</span><span>+</span></button>
@@ -761,7 +796,7 @@ form label{display:block}
       <h3>Opening Hours</h3>
       <div class="hours">
         <div><span>Emergency & ambulance</span><b>24/7, every day</b></div>
-        <div><span>Outdoor offices</span><b>Mon–Sat, 9 AM–10 PM</b></div>
+        <div><span>Outpatient clinics</span><b>Mon–Sat, 9 AM–10 PM</b></div>
         <div><span>Diagnostics & lab</span><b>Daily, 7 AM–11 PM</b></div>
         <div><span>Pharmacy</span><b>24/7, every day</b></div>
         <div><span>Visiting hours (admitted)</span><b>4–6 PM & 8–9 PM</b></div>
@@ -773,7 +808,7 @@ form label{display:block}
 
 
 <section data-catalog-map style="padding:56px 20px;max-width:1100px;margin:0 auto"><h2 style="text-align:center;margin:0 0 20px;font-size:1.6rem">Find Us</h2><iframe title="Find Us" src="https://www.google.com/maps?q=428%20Main%20Street%2C%20Columbus%2C%20OH%2043215&output=embed" width="100%" height="320" style="border:0;width:100%;height:320px;border-radius:16px;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></section>
-<footer class="std-footer"><div class="wrap">
+<section id="fix9tool" class="fix9tool"><div class="fix9wrap"><h2 class="">Search test prices</h2><p class="fix9intro">Pick a test to see its price — reports are ready the same day.</p><select class="fix9sel" data-fix9-kind="finder" aria-label="tool"><option value="">Choose…</option><option value="cbc|সিবিসি" data-label-bn="সিবিসি" data-label-en="CBC" data-bn="সিবিসি" data-en="CBC">CBC</option><option value="sugar|সুগার|fbs" data-label-bn="ব্লাড সুগার" data-label-en="Blood sugar" data-bn="ব্লাড সুগার" data-en="Blood sugar">Blood sugar</option><option value="lipid|লিপিড" data-label-bn="লিপিড প্রোফাইল" data-label-en="Lipid profile" data-bn="লিপিড প্রোফাইল" data-en="Lipid profile">Lipid profile</option><option value="hba1c|এইচবিএ" data-label-bn="এইচবিএ১সি" data-label-en="HbA1c" data-bn="এইচবিএ১সি" data-en="HbA1c">HbA1c</option><option value="ecg|ইসিজি" data-label-bn="ইসিজি" data-label-en="ECG" data-bn="ইসিজি" data-en="ECG">ECG</option></select><div class="fix9out" id="fix9out" aria-live="polite"></div><p class="fix9cta"><a class="fix9btn" href="tel:+8801620554838"><span class="">Book a test</span></a> <a class="fix9btn fix9wa" href="https://wa.me/8801811227735" target="_blank" rel="noopener">WhatsApp</a></p></div></section><footer class="std-footer"><div class="wrap">
   <div class="fgrid">
     <div>
       <a class="logo" href="#home">
@@ -781,7 +816,7 @@ form label{display:block}
         <span><span class="name">Arogya Hospital</span><small>AROGYA HOSPITAL &amp; DIAGNOSTIC</small></span>
       </a>
       <p>Calm, reliable care with transparent costs in Columbus, OH — since 2011.</p>
-      <a class="fb-link" target="_blank" rel="noopener" href="https://facebook.com/yourpage"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg><span>Facebook Page</span></a>
+      <a class="fb-link" target="_blank" rel="noopener" href="#fix8-social"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg><span>Facebook Page</span></a>
     </div>
     <div>
       <h4>Departments</h4>
@@ -907,5 +942,92 @@ document.querySelectorAll('a[href^="#"]').forEach(function(a){
 fit();window.addEventListener('load',fit);window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);setTimeout(fit,600);})();
 </script>
 <style id="std-fixes">.mq-track,.track,.mtrack,.marquee-track{animation-duration:40s!important;animation-play-state:running!important}@media (prefers-reduced-motion:reduce){.mq-track,.track,.mtrack,.marquee-track{animation-play-state:running!important}}.wa-float-std{position:fixed!important;right:20px!important;bottom:20px!important;width:56px!important;height:56px!important;border-radius:50%!important;background:#25D366!important;box-shadow:0 6px 20px rgba(0,0,0,.25)!important;z-index:999!important;display:grid!important;place-items:center!important;padding:0!important;margin:0!important;border:0!important;text-decoration:none!important}.wa-float-std svg{width:30px!important;height:30px!important;display:block!important;fill:#fff!important;color:#fff!important}.std-footer{border-top:3px solid #a83a2c!important}.std-pad-t{padding-top:64px!important}.std-pad-b{padding-bottom:64px!important}@media(max-width:760px){.std-pad-t{padding-top:48px!important}.std-pad-b{padding-bottom:48px!important}}</style><script>/*en-attr-fix*/(function(){function ap(){var l='en';document.querySelectorAll('[data-bn-ph]').forEach(function(e){e.placeholder=l==='bn'?e.dataset.bnPh:e.dataset.enPh});document.querySelectorAll('[data-bn-aria]').forEach(function(e){e.setAttribute('aria-label',l==='bn'?e.dataset.bnAria:e.dataset.enAria)});document.querySelectorAll('[data-bn-alt]').forEach(function(e){e.alt=l==='bn'?e.dataset.bnAlt:e.dataset.enAlt})}new MutationObserver(ap).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});ap();})();</script>
-<a href="../" aria-label="Back to Catalog" style="position:fixed;left:14px;bottom:16px;z-index:9999;background:#0e4d3a;color:#fff;text-decoration:none;font-family:'Hind Siliguri',sans-serif;font-weight:700;font-size:14px;padding:10px 16px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.28)">← Back to Catalog</a></body>
+<a href="../" aria-label="Back to Catalog" style="position:fixed;left:14px;bottom:16px;z-index:9999;background:#0e4d3a;color:#fff;text-decoration:none;font-family:'Hind Siliguri',sans-serif;font-weight:700;font-size:14px;padding:10px 16px;border-radius:99px;box-shadow:0 8px 24px rgba(0,0,0,.28)">← Back to Catalog</a><style id="fix8">
+.fix8-card-img{width:100%;height:180px;object-fit:cover;border-radius:14px;display:block;margin:0 0 14px}
+.reveal,.rv{opacity:1!important;transform:none!important}
+img[src=""],img:not([src]){display:none!important}
+a[href="#fix8-social"]{display:none!important}
+</style><script id="fix8-contrast">(function(){
+function lum(c){var m=c.match(/[\d.]+/g);if(!m)return null;var r=+m[0],g=+m[1],b=+m[2];if(c.indexOf('color(srgb')===0){r*=255;g*=255;b*=255}if(m.length>3&&+m[3]===0)return null;function f(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4)}return 0.2126*f(r)+0.7152*f(g)+0.0722*f(b)}
+function ratio(a,b){return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05)}
+function run(){document.querySelectorAll('a,button').forEach(function(e){
+ var cs=getComputedStyle(e); if(cs.backgroundImage!=='none')return;
+ var bg=lum(cs.backgroundColor); if(bg===null)return;
+ var fg=lum(cs.color); if(fg===null)return;
+ if(ratio(fg,bg)<3.5){ var cc=ratio(0,bg)>ratio(1,bg)?'#111111':'#ffffff'; e.style.setProperty('color',cc,'important'); e.querySelectorAll('*').forEach(function(x){x.style.setProperty('color',cc,'important')}); }
+});} run(); setTimeout(run,900); new MutationObserver(function(){run()}).observe(document.body,{childList:true,subtree:true}); })();</script><nav class="fix9bar" aria-label="quick actions"><a href="tel:+8801620554838"><span class="">Call</span></a><a class="fix9bar-wa" href="https://wa.me/8801811227735" target="_blank" rel="noopener">WhatsApp</a><a class="fix9bar-book" id="fix9book" href="#fix9tool"><span class="">Appointment</span></a></nav>
+<script id="fix9js">
+(function(){
+var langNow=function(){return document.documentElement.lang==='en'?'en':'bn'};
+var out=document.getElementById('fix9out');
+function show(bn,en){if(out)out.textContent=(langNow()==='en'?en:bn);}
+var sel=document.querySelector('.fix9sel');
+if(sel)sel.addEventListener('change',function(){
+ var o=sel.options[sel.selectedIndex]; if(!o||!o.value)return;
+ if(sel.dataset.fix9Kind==='finder'){
+   var re; try{re=new RegExp(o.value,'i')}catch(e){re=null}
+   var names=[];
+   if(re){document.querySelectorAll('h3,h4').forEach(function(h){
+     var card=h.closest('article,li,div'); var t=(card?card.textContent:h.textContent)||'';
+     if(re.test(t)&&h.textContent.trim()&&names.indexOf(h.textContent.trim())<0&&names.length<5)names.push(h.textContent.trim());
+   });}
+   var label=langNow()==='en'?o.dataset.labelEn:o.dataset.labelBn;
+   if(names.length){out.textContent=label+': '+names.join(' · ');}
+   else show('এই বিভাগের বিস্তারিত জানতে কল করুন — সিরিয়াল ও ফি জানিয়ে দেওয়া হবে।','Call us for details on this — we will share serial and fee information.');
+ }else show(o.dataset.outBn,o.dataset.outEn);
+});
+document.querySelectorAll('.fix9chip').forEach(function(c){c.addEventListener('click',function(){
+ document.querySelectorAll('.fix9chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on');
+ show(c.dataset.outBn,c.dataset.outEn);});});
+var chks=document.querySelectorAll('.fix9chk');
+function updChecks(){var total=0,n=0;chks.forEach(function(c){if(c.checked){total+=+c.value;n++}});
+ if(!n){if(out)out.textContent='';return}
+ var hr=Math.floor(total/60),mn=total%60;
+ show(n+'টি সার্ভিস বেছে নিয়েছেন — মোট প্রায় '+hr+' ঘণ্টা '+(mn?mn+' মিনিট ':'')+'লাগবে। বিয়ের দিন হলে আগের দিন ট্রায়াল রাখুন।',
+    'You picked '+n+' services — about '+hr+'h '+(mn?mn+'m ':'')+'in total. For a wedding day, keep a trial the day before.');}
+chks.forEach(function(c){c.addEventListener('change',updChecks)});
+var bmiBtn=document.getElementById('fix9bmiBtn');
+if(bmiBtn)bmiBtn.addEventListener('click',function(){
+ var h=+document.getElementById('fix9h').value,w=+document.getElementById('fix9w').value;
+ if(!h||!w){show('উচ্চতা ও ওজন দুটোই দিন।','Please enter both height and weight.');return}
+ var bmi=w/Math.pow(h/100,2),catBn,catEn;
+ if(bmi<18.5){catBn='ওজন কম — মাসল বাড়ানোর ট্রেনিং ও খাবারের পরিকল্পনা লাগবে।';catEn='Underweight — muscle-building training and a food plan will help.'}
+ else if(bmi<25){catBn='স্বাভাবিক ওজন — ফিটনেস ধরে রাখতে সপ্তাহে ৩–৪ দিন ট্রেনিং করুন।';catEn='Normal weight — train 3–4 days a week to stay fit.'}
+ else if(bmi<30){catBn='ওজন একটু বেশি — কার্ডিও ও স্ট্রেংথ মিলিয়ে শুরু করুন, ডায়েট চার্ট ফ্রি।';catEn='Slightly overweight — start with cardio plus strength; diet chart is free.'}
+ else{catBn='ওজন বেশি — ট্রেনারের তত্ত্বাবধানে ধীরে শুরু করুন, আমরা পাশে আছি।';catEn='Obese range — start gently under a trainer; we are with you.'}
+ show('আপনার BMI '+bmi.toFixed(1)+' — '+catBn,'Your BMI is '+bmi.toFixed(1)+' — '+catEn);});
+/* sticky compact header if static */
+var hd=document.querySelector('header');
+if(hd&&getComputedStyle(hd).position==='static'){hd.style.position='sticky';hd.style.top='0';hd.style.zIndex='999';hd.style.background=getComputedStyle(document.body).backgroundColor;}
+/* bottom bar booking target */
+var book=document.getElementById('fix9book');
+if(book){var form=document.querySelector('form');var sec=form?form.closest('section'):null;
+ if(sec&&sec.id)book.href='#'+sec.id; else if(form){book.href='#';book.addEventListener('click',function(e){e.preventDefault();form.scrollIntoView({behavior:'smooth'});});}}
+/* open/closed badge guard */
+var ot=document.getElementById('openText');
+if(ot&&ot.textContent.trim()==='undefined')ot.textContent=ot.dataset.openEn||'Open now';
+/* language remnants */
+var DICT={'আমাদের অবস্থান':'Our Location','সামনে':'Next','← ক্যাটালগে ফিরুন':'← Back to catalog','পেছনে':'Previous','ক্রেতার মতামত':'Customer reviews','গ্রাহকদের মতামত':'Customer reviews'};
+document.addEventListener('click',function(ev){
+ var b=ev.target.closest('#langEn,#langBn,#langBtn,#le,#lb,.langbtn,[data-lang]'); if(!b)return;
+ setTimeout(function(){
+  var en=b.dataset&&b.dataset.lang?b.dataset.lang==='en':b.id==='langBtn'?b.textContent.trim()==='বাংলা':(b.id==='langEn'||b.id==='le'||b.textContent.trim()==='EN')?true:(b.id==='langBn'||b.id==='lb')?false:langNow()==='en';
+  document.documentElement.lang=en?'en':'bn';
+  var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var nodes=[];
+  while(walker.nextNode())nodes.push(walker.currentNode);
+  nodes.forEach(function(n){var t=n.textContent.trim();
+   if(en&&DICT[t]){n._fix9bn=n.textContent;n.textContent=n.textContent.replace(t,DICT[t]);}
+   else if(!en&&n._fix9bn){n.textContent=n._fix9bn;}});
+  document.querySelectorAll('#fix9tool [data-bn],.fix9tips [data-bn],.fix9bar [data-bn]').forEach(function(e){
+   if(e.children.length===0)e.textContent=en?e.dataset.en:e.dataset.bn;});
+  var s=document.querySelector('.fix9sel');
+  if(s&&s.options[0])s.options[0].textContent=en?'Choose…':'বেছে নিন…';
+  if(s&&s.value)s.dispatchEvent(new Event('change',{bubbles:true}));
+  var on=document.querySelector('.fix9chip.on'); if(on)on.click();
+  if(document.querySelector('.fix9chk:checked'))updChecks(); var bb=document.getElementById('fix9bmiBtn'); if(bb&&document.getElementById('fix9out').textContent)bb.click();
+ },80);
+});
+})();
+</script>
+</body>
 </html>
