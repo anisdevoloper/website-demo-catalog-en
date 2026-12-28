@@ -188,6 +188,41 @@ header .hcta,header .btn-p{color:#fff!important}
 header .callbtn{color:#fff!important}
 header .burger:empty::before{content:"\2630";font-size:20px;line-height:1}
 </style>
+
+<style id="fix9css">
+.fix9tool,.fix9tips{padding:56px 20px}
+.fix9wrap{max-width:860px;margin:0 auto}
+.fix9tool h2,.fix9tips h2{margin:0 0 10px}
+.fix9intro{opacity:.85;margin:0 0 20px;line-height:1.6}
+.fix9sel{width:100%;max-width:520px;min-height:52px;font-size:16px;padding:12px 14px;border-radius:12px;border:1.5px solid rgba(0,0,0,.25);background:#fff;color:#111}
+.fix9chips{display:flex;flex-wrap:wrap;gap:10px}
+.fix9chip{min-height:48px;padding:12px 20px;border-radius:999px;border:1.5px solid rgba(0,0,0,.3);background:#fff;color:#111;font-size:15px;cursor:pointer}
+.fix9chip.on{background:#111;color:#fff}
+.fix9checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.fix9check{display:flex;gap:10px;align-items:center;min-height:52px;padding:12px 14px;border:1.5px solid rgba(0,0,0,.18);border-radius:12px;background:#fff;color:#111;cursor:pointer}
+.fix9check input{width:22px;height:22px;flex:none}
+.fix9bmi{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.fix9bmi label{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.fix9bmi input{min-height:52px;width:150px;font-size:16px;padding:10px 12px;border-radius:12px;border:1.5px solid rgba(0,0,0,.25)}
+.fix9go{min-height:52px;padding:12px 22px;border-radius:12px;border:0;background:#111;color:#fff;font-size:15px;cursor:pointer}
+.fix9out{margin-top:18px;padding:16px 18px;border-radius:14px;background:rgba(0,0,0,.05);line-height:1.65;min-height:24px}
+.fix9out:empty{display:none}
+.fix9cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.fix9btn{display:inline-flex;align-items:center;min-height:52px;padding:12px 24px;border-radius:12px;background:#111;color:#fff!important;text-decoration:none;font-weight:600}
+.fix9wa{background:#1da851}
+.fix9tips ul{line-height:1.9;padding-left:20px}
+.fix9bar{display:none}
+@media(max-width:760px){
+ body{padding-bottom:78px!important}
+ header.site,header{padding-top:6px!important;padding-bottom:6px!important}
+ h1{padding-left:2px}
+ .fix9bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#111;padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+ .fix9bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;background:#fff;color:#111!important;text-decoration:none;font-weight:700;font-size:15px}
+ .fix9bar a.fix9bar-wa{background:#1da851;color:#fff!important}
+ .fix9bar a.fix9bar-book{background:#f59e0b;color:#111!important}
+ .wa-float-std{bottom:96px!important}
+}
+h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:600}header.site,header{border-bottom:1px solid rgba(0,0,0,.1)}[class*=card]{border-radius:10px}.btn,a.btn,button.btn{border-radius:10px!important}section h2{border-left:5px solid var(--accent,var(--brand,var(--teal,#0f766e)));padding-left:14px}</style>
 </head><body>
 <header class="site"><div class="hbar">
 <a class="logo" href="#top"><span class="mark">L</span><span><b>Labonno Lounge</b><small>Labonno Lounge</small></span></a>
@@ -317,7 +352,7 @@ header .burger:empty::before{content:"\2630";font-size:20px;line-height:1}
 
 <!-- WP/Elementor section 9: rebuild as one Elementor section -->
 <section data-catalog-map style="padding:56px 20px;max-width:1100px;margin:0 auto"><h2 style="text-align:center;margin:0 0 20px;font-size:1.6rem">Find Us</h2><iframe title="Find Us" src="https://www.google.com/maps?q=428%20Main%20Street%2C%20Columbus%2C%20OH%2043215&output=embed" width="100%" height="320" style="border:0;width:100%;height:320px;border-radius:16px;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></section>
-<footer class="std-footer"><div class="wrap"><div class="fgrid">
+<section id="fix9tool" class="fix9tool"><div class="fix9wrap"><h2 class="">Plan your visit by service</h2><p class="fix9intro">Pick a service to see how long it takes. Prices are in the list.</p><select class="fix9sel" data-fix9-kind="select" aria-label="tool"><option value="">Choose…</option><option value="1" data-out-bn="সাধারণত ৪৫ মিনিট–১ ঘণ্টা। ধোয়া ও ব্লো-ড্রাইসহ।" data-out-en="Usually 45 minutes to 1 hour, including wash and blow-dry." data-bn="হেয়ার কাট ও স্টাইলিং" data-en="Haircut and styling">Haircut and styling</option><option value="1" data-out-bn="ত্বকের ধরন অনুযায়ী ১–১.৫ ঘণ্টা। আগের দিন স্ক্রাব এড়িয়ে আসুন।" data-out-en="1 to 1.5 hours depending on skin type. Avoid scrubbing the day before." data-bn="ফেসিয়াল" data-en="Facial">Facial</option><option value="1" data-out-bn="২–৩ ঘণ্টা হাতে রাখুন; প্যাচ টেস্টের জন্য আগে একবার আসতে হতে পারে।" data-out-en="Keep 2–3 hours free; a patch test may need a short earlier visit." data-bn="হেয়ার কালার" data-en="Hair colour">Hair colour</option><option value="1" data-out-bn="দুটো মিলিয়ে প্রায় ১.৫ ঘণ্টা।" data-out-en="About 1.5 hours for both together." data-bn="ম্যানিকিউর-পেডিকিউর" data-en="Manicure and pedicure">Manicure and pedicure</option><option value="1" data-out-bn="২ ঘণ্টার সেশন; পছন্দের লুকের ছবি সঙ্গে আনলে ভালো হয়।" data-out-en="A 2-hour session; bring photos of looks you like." data-bn="ব্রাইডাল ট্রায়াল" data-en="Bridal trial">Bridal trial</option></select><div class="fix9out" id="fix9out" aria-live="polite"></div><p class="fix9cta"><a class="fix9btn" href="tel:+8801620554838"><span class="">Book an appointment</span></a> <a class="fix9btn fix9wa" href="https://wa.me/8801811227735" target="_blank" rel="noopener">WhatsApp</a></p></div></section><section class="fix9tips"><div class="fix9wrap"><h2 class="">Before your visit</h2><ul><li><span class="">Wash your hair the day before a colour service.</span></li><li><span class="">Book bridal services at least two weeks ahead.</span></li><li><span class="">Bring photos of looks you like — it helps us match them.</span></li></ul></div></section><footer class="std-footer"><div class="wrap"><div class="fgrid">
 <div><h3>Labonno Lounge</h3>
 <p>Skin, hair and bridal care in a calm Columbus lounge — premium products, senior artists and a personal consultation.</p></div>
 <div><h3>Quick Links</h3><ul>
@@ -467,66 +502,7 @@ det.onclick=function(e){if(e.target===det)det.classList.remove('open')};
 render();
 })();
 </script>
-<!-- Demo live-chat widget (premium) -->
-<style>
-#demo-chat-btn{position:fixed;right:22px;bottom:92px;z-index:9998;width:56px;height:56px;border-radius:50%;border:none;cursor:pointer;background:#111827;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.28);display:flex;align-items:center;justify-content:center;transition:transform .2s}
-#demo-chat-btn:hover{transform:scale(1.06)}
-#demo-chat-btn svg{width:26px;height:26px;fill:#fff}
-#demo-chat-btn .dc-dot{position:absolute;top:2px;right:2px;width:13px;height:13px;border-radius:50%;background:#22c55e;border:2px solid #fff}
-#demo-chat-panel{position:fixed;right:18px;bottom:160px;max-height:calc(100dvh - 184px);z-index:9999;width:340px;max-width:calc(100vw - 36px);height:460px;background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.30);display:none;flex-direction:column;overflow:hidden;font-family:inherit}
-#demo-chat-panel.dc-open{display:flex}
-#demo-chat-head{background:#111827;color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px}
-#demo-chat-head .dc-avatar{width:36px;height:36px;border-radius:50%;background:#22c55e;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;flex:none}
-#demo-chat-head .dc-title{font-weight:700;font-size:15px;line-height:1.2}
-#demo-chat-head .dc-sub{font-size:12px;opacity:.75}
-#demo-chat-close{margin-left:auto;background:none;border:none;color:#fff;font-size:20px;cursor:pointer;line-height:1;padding:4px}
-#demo-chat-msgs{flex:1;overflow-y:auto;padding:14px;background:#f3f4f6;display:flex;flex-direction:column;gap:8px}
-.dc-msg{max-width:82%;padding:9px 12px;border-radius:14px;font-size:14px;line-height:1.45;word-wrap:break-word;white-space:pre-wrap}
-.dc-bot{background:#fff;color:#111827;align-self:flex-start;border-bottom-left-radius:4px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
-.dc-user{background:#111827;color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
-.dc-typing{display:flex;gap:4px;align-items:center}
-.dc-typing span{width:7px;height:7px;border-radius:50%;background:#9ca3af;animation:dcblink 1s infinite}
-.dc-typing span:nth-child(2){animation-delay:.2s}.dc-typing span:nth-child(3){animation-delay:.4s}
-@keyframes dcblink{0%,100%{opacity:.3}50%{opacity:1}}
-#demo-chat-form{display:flex;gap:8px;padding:10px;background:#fff;border-top:1px solid #e5e7eb}
-#demo-chat-input{flex:1;background:#fff;color:#111827;border:1px solid #d1d5db;border-radius:999px;padding:10px 14px;font-size:14px;outline:none;font-family:inherit;min-width:0}
-#demo-chat-input:focus{border-color:#111827}
-#demo-chat-send{width:42px;height:42px;flex:none;border-radius:50%;border:none;background:#111827;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
-#demo-chat-send svg{width:18px;height:18px;fill:#fff}
-@media(max-width:480px){#demo-chat-panel{right:12px;bottom:156px;width:calc(100vw - 24px);height:62dvh;max-height:calc(100dvh - 180px)}#demo-chat-btn{right:14px;bottom:88px;width:52px;height:52px}}
-</style>
-<button id="demo-chat-btn" type="button" aria-label="Live chat"><span class="dc-dot"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/></svg></button>
-<div id="demo-chat-panel" role="dialog" aria-label="Live chat">
-  <div id="demo-chat-head"><div class="dc-avatar">C</div><div><div class="dc-title" id="demo-chat-title">Live Chat</div><div class="dc-sub" id="demo-chat-sub">Online</div></div><button id="demo-chat-close" type="button" aria-label="Close chat">&times;</button></div>
-  <div id="demo-chat-msgs"></div>
-  <form id="demo-chat-form"><input id="demo-chat-input" type="text" autocomplete="off"><button id="demo-chat-send" type="submit" aria-label="Send message"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21l21-9L2 3v7l15 2-15 2v7z"/></svg></button></form>
-</div>
-<script>
-(function(){
-var DEFAULT_LANG='en';
-var T={
- en:{title:'Live Chat',sub:'Online',greet:'Hello! How can I help you?',reply:"Sorry, this site is not live yet. Once the site goes live, you'll be able to chat here.",ph:'Type your message...'}
-};
-function curLang(){var l=(window.lang||document.documentElement.lang||DEFAULT_LANG);return T[l]?l:DEFAULT_LANG;}
-var btn=document.getElementById('demo-chat-btn'),panel=document.getElementById('demo-chat-panel'),
-msgs=document.getElementById('demo-chat-msgs'),form=document.getElementById('demo-chat-form'),
-input=document.getElementById('demo-chat-input'),greeted=false;
-function addMsg(text,who){var d=document.createElement('div');d.className='dc-msg '+(who==='user'?'dc-user':'dc-bot');d.textContent=text;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d;}
-function applyLang(){var t=T[curLang()];document.getElementById('demo-chat-title').textContent=t.title;document.getElementById('demo-chat-sub').textContent=t.sub;input.placeholder=t.ph;}
-btn.addEventListener('click',function(){
- panel.classList.toggle('dc-open');applyLang();
- if(panel.classList.contains('dc-open')){if(!greeted){greeted=true;addMsg(T[curLang()].greet,'bot');}input.focus();}
-});
-document.getElementById('demo-chat-close').addEventListener('click',function(){panel.classList.remove('dc-open');});
-form.addEventListener('submit',function(e){
- e.preventDefault();var v=input.value.trim();if(!v)return;
- addMsg(v,'user');input.value='';
- var typing=document.createElement('div');typing.className='dc-msg dc-bot dc-typing';typing.innerHTML='<span></span><span></span><span></span>';
- msgs.appendChild(typing);msgs.scrollTop=msgs.scrollHeight;
- setTimeout(function(){typing.remove();addMsg(T[curLang()].reply,'bot');},900);
-});
-})();
-</script>
+
 <style id="fix5">
 /* fix5: trending e-commerce visual, tier-distinct buttons/hero, unbroken cards */
 .reveal,.rv,[data-reveal],.fade-up{opacity:1!important;transform:none!important;visibility:visible!important}
@@ -552,6 +528,93 @@ section{scroll-margin-top:90px}.tease,.rev{margin-top:0!important}
   },60);
  },true);
  document.querySelectorAll('h3').forEach(function(h){if(/রিটার্ন সুবিধা|return facility/i.test(h.textContent)&&h.textContent.indexOf('↩')<0)h.textContent='↩ '+h.textContent;});
+})();
+</script>
+<style id="fix8">
+.fix8-card-img{width:100%;height:180px;object-fit:cover;border-radius:14px;display:block;margin:0 0 14px}
+.reveal,.rv{opacity:1!important;transform:none!important}
+img[src=""],img:not([src]){display:none!important}
+a[href="#fix8-social"]{display:none!important}
+</style><script id="fix8-contrast">(function(){
+function lum(c){var m=c.match(/[\d.]+/g);if(!m)return null;var r=+m[0],g=+m[1],b=+m[2];if(c.indexOf('color(srgb')===0){r*=255;g*=255;b*=255}if(m.length>3&&+m[3]===0)return null;function f(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4)}return 0.2126*f(r)+0.7152*f(g)+0.0722*f(b)}
+function ratio(a,b){return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05)}
+function run(){document.querySelectorAll('a,button').forEach(function(e){
+ var cs=getComputedStyle(e); if(cs.backgroundImage!=='none')return;
+ var bg=lum(cs.backgroundColor); if(bg===null)return;
+ var fg=lum(cs.color); if(fg===null)return;
+ if(ratio(fg,bg)<3.5){ var cc=ratio(0,bg)>ratio(1,bg)?'#111111':'#ffffff'; e.style.setProperty('color',cc,'important'); e.querySelectorAll('*').forEach(function(x){x.style.setProperty('color',cc,'important')}); }
+});} run(); setTimeout(run,900); new MutationObserver(function(){run()}).observe(document.body,{childList:true,subtree:true}); })();</script><nav class="fix9bar" aria-label="quick actions"><a href="tel:+8801620554838"><span class="">Call</span></a><a class="fix9bar-wa" href="https://wa.me/8801811227735" target="_blank" rel="noopener">WhatsApp</a><a class="fix9bar-book" id="fix9book" href="#fix9tool"><span class="">Book</span></a></nav>
+<script id="fix9js">
+(function(){
+var langNow=function(){return document.documentElement.lang==='en'?'en':'bn'};
+var out=document.getElementById('fix9out');
+function show(bn,en){if(out)out.textContent=(langNow()==='en'?en:bn);}
+var sel=document.querySelector('.fix9sel');
+if(sel)sel.addEventListener('change',function(){
+ var o=sel.options[sel.selectedIndex]; if(!o||!o.value)return;
+ if(sel.dataset.fix9Kind==='finder'){
+   var re; try{re=new RegExp(o.value,'i')}catch(e){re=null}
+   var names=[];
+   if(re){document.querySelectorAll('h3,h4').forEach(function(h){
+     var card=h.closest('article,li,div'); var t=(card?card.textContent:h.textContent)||'';
+     if(re.test(t)&&h.textContent.trim()&&names.indexOf(h.textContent.trim())<0&&names.length<5)names.push(h.textContent.trim());
+   });}
+   var label=langNow()==='en'?o.dataset.labelEn:o.dataset.labelBn;
+   if(names.length){out.textContent=label+': '+names.join(' · ');}
+   else show('এই বিভাগের বিস্তারিত জানতে কল করুন — সিরিয়াল ও ফি জানিয়ে দেওয়া হবে।','Call us for details on this — we will share serial and fee information.');
+ }else show(o.dataset.outBn,o.dataset.outEn);
+});
+document.querySelectorAll('.fix9chip').forEach(function(c){c.addEventListener('click',function(){
+ document.querySelectorAll('.fix9chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on');
+ show(c.dataset.outBn,c.dataset.outEn);});});
+var chks=document.querySelectorAll('.fix9chk');
+function updChecks(){var total=0,n=0;chks.forEach(function(c){if(c.checked){total+=+c.value;n++}});
+ if(!n){if(out)out.textContent='';return}
+ var hr=Math.floor(total/60),mn=total%60;
+ show(n+'টি সার্ভিস বেছে নিয়েছেন — মোট প্রায় '+hr+' ঘণ্টা '+(mn?mn+' মিনিট ':'')+'লাগবে। বিয়ের দিন হলে আগের দিন ট্রায়াল রাখুন।',
+    'You picked '+n+' services — about '+hr+'h '+(mn?mn+'m ':'')+'in total. For a wedding day, keep a trial the day before.');}
+chks.forEach(function(c){c.addEventListener('change',updChecks)});
+var bmiBtn=document.getElementById('fix9bmiBtn');
+if(bmiBtn)bmiBtn.addEventListener('click',function(){
+ var h=+document.getElementById('fix9h').value,w=+document.getElementById('fix9w').value;
+ if(!h||!w){show('উচ্চতা ও ওজন দুটোই দিন।','Please enter both height and weight.');return}
+ var bmi=w/Math.pow(h/100,2),catBn,catEn;
+ if(bmi<18.5){catBn='ওজন কম — মাসল বাড়ানোর ট্রেনিং ও খাবারের পরিকল্পনা লাগবে।';catEn='Underweight — muscle-building training and a food plan will help.'}
+ else if(bmi<25){catBn='স্বাভাবিক ওজন — ফিটনেস ধরে রাখতে সপ্তাহে ৩–৪ দিন ট্রেনিং করুন।';catEn='Normal weight — train 3–4 days a week to stay fit.'}
+ else if(bmi<30){catBn='ওজন একটু বেশি — কার্ডিও ও স্ট্রেংথ মিলিয়ে শুরু করুন, ডায়েট চার্ট ফ্রি।';catEn='Slightly overweight — start with cardio plus strength; diet chart is free.'}
+ else{catBn='ওজন বেশি — ট্রেনারের তত্ত্বাবধানে ধীরে শুরু করুন, আমরা পাশে আছি।';catEn='Obese range — start gently under a trainer; we are with you.'}
+ show('আপনার BMI '+bmi.toFixed(1)+' — '+catBn,'Your BMI is '+bmi.toFixed(1)+' — '+catEn);});
+/* sticky compact header if static */
+var hd=document.querySelector('header');
+if(hd&&getComputedStyle(hd).position==='static'){hd.style.position='sticky';hd.style.top='0';hd.style.zIndex='999';hd.style.background=getComputedStyle(document.body).backgroundColor;}
+/* bottom bar booking target */
+var book=document.getElementById('fix9book');
+if(book){var form=document.querySelector('form');var sec=form?form.closest('section'):null;
+ if(sec&&sec.id)book.href='#'+sec.id; else if(form){book.href='#';book.addEventListener('click',function(e){e.preventDefault();form.scrollIntoView({behavior:'smooth'});});}}
+/* open/closed badge guard */
+var ot=document.getElementById('openText');
+if(ot&&ot.textContent.trim()==='undefined')ot.textContent=ot.dataset.openEn||'Open now';
+/* language remnants */
+var DICT={'আমাদের অবস্থান':'Our Location','সামনে':'Next','← ক্যাটালগে ফিরুন':'← Back to catalog','পেছনে':'Previous','ক্রেতার মতামত':'Customer reviews','গ্রাহকদের মতামত':'Customer reviews'};
+document.addEventListener('click',function(ev){
+ var b=ev.target.closest('#langEn,#langBn,#langBtn,#le,#lb,.langbtn,[data-lang]'); if(!b)return;
+ setTimeout(function(){
+  var en=b.dataset&&b.dataset.lang?b.dataset.lang==='en':b.id==='langBtn'?b.textContent.trim()==='বাংলা':(b.id==='langEn'||b.id==='le'||b.textContent.trim()==='EN')?true:(b.id==='langBn'||b.id==='lb')?false:langNow()==='en';
+  document.documentElement.lang=en?'en':'bn';
+  var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var nodes=[];
+  while(walker.nextNode())nodes.push(walker.currentNode);
+  nodes.forEach(function(n){var t=n.textContent.trim();
+   if(en&&DICT[t]){n._fix9bn=n.textContent;n.textContent=n.textContent.replace(t,DICT[t]);}
+   else if(!en&&n._fix9bn){n.textContent=n._fix9bn;}});
+  document.querySelectorAll('#fix9tool [data-bn],.fix9tips [data-bn],.fix9bar [data-bn]').forEach(function(e){
+   if(e.children.length===0)e.textContent=en?e.dataset.en:e.dataset.bn;});
+  var s=document.querySelector('.fix9sel');
+  if(s&&s.options[0])s.options[0].textContent=en?'Choose…':'বেছে নিন…';
+  if(s&&s.value)s.dispatchEvent(new Event('change',{bubbles:true}));
+  var on=document.querySelector('.fix9chip.on'); if(on)on.click();
+  if(document.querySelector('.fix9chk:checked'))updChecks(); var bb=document.getElementById('fix9bmiBtn'); if(bb&&document.getElementById('fix9out').textContent)bb.click();
+ },80);
+});
 })();
 </script>
 </body></html>
