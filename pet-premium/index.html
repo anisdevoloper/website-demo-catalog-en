@@ -206,6 +206,41 @@ form label{display:block}
 .form-row,.field-row,.form-grid,.fields,.checkout-grid,.order-grid{grid-template-columns:1fr!important}
 }
 </style><style>/* hero-padding-fix */@media(max-width:960px){.hero-full .wrap,.hero-video .inner,.hero .wrap.inner,.hero-split .wrap.hero-grid{padding-left:20px!important;padding-right:20px!important;box-sizing:border-box}}</style><style>/* cart-order-fix-A */@media(max-width:980px){header .iconbtn{order:3!important;margin-left:0!important;margin-right:0!important;flex:none!important}}</style>
+
+<style id="fix9css">
+.fix9tool,.fix9tips{padding:56px 20px}
+.fix9wrap{max-width:860px;margin:0 auto}
+.fix9tool h2,.fix9tips h2{margin:0 0 10px}
+.fix9intro{opacity:.85;margin:0 0 20px;line-height:1.6}
+.fix9sel{width:100%;max-width:520px;min-height:52px;font-size:16px;padding:12px 14px;border-radius:12px;border:1.5px solid rgba(0,0,0,.25);background:#fff;color:#111}
+.fix9chips{display:flex;flex-wrap:wrap;gap:10px}
+.fix9chip{min-height:48px;padding:12px 20px;border-radius:999px;border:1.5px solid rgba(0,0,0,.3);background:#fff;color:#111;font-size:15px;cursor:pointer}
+.fix9chip.on{background:#111;color:#fff}
+.fix9checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.fix9check{display:flex;gap:10px;align-items:center;min-height:52px;padding:12px 14px;border:1.5px solid rgba(0,0,0,.18);border-radius:12px;background:#fff;color:#111;cursor:pointer}
+.fix9check input{width:22px;height:22px;flex:none}
+.fix9bmi{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+.fix9bmi label{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.fix9bmi input{min-height:52px;width:150px;font-size:16px;padding:10px 12px;border-radius:12px;border:1.5px solid rgba(0,0,0,.25)}
+.fix9go{min-height:52px;padding:12px 22px;border-radius:12px;border:0;background:#111;color:#fff;font-size:15px;cursor:pointer}
+.fix9out{margin-top:18px;padding:16px 18px;border-radius:14px;background:rgba(0,0,0,.05);line-height:1.65;min-height:24px}
+.fix9out:empty{display:none}
+.fix9cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.fix9btn{display:inline-flex;align-items:center;min-height:52px;padding:12px 24px;border-radius:12px;background:#111;color:#fff!important;text-decoration:none;font-weight:600}
+.fix9wa{background:#1da851}
+.fix9tips ul{line-height:1.9;padding-left:20px}
+.fix9bar{display:none}
+@media(max-width:760px){
+ body{padding-bottom:78px!important}
+ header.site,header{padding-top:6px!important;padding-bottom:6px!important}
+ h1{padding-left:2px}
+ .fix9bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#111;padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+ .fix9bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;background:#fff;color:#111!important;text-decoration:none;font-weight:700;font-size:15px}
+ .fix9bar a.fix9bar-wa{background:#1da851;color:#fff!important}
+ .fix9bar a.fix9bar-book{background:#f59e0b;color:#111!important}
+ .wa-float-std{bottom:96px!important}
+}
+[class*=card]{border-radius:26px!important}h2{letter-spacing:-.01em}[class*=card]{border-radius:4px}.btn,a.btn,button.btn{border-radius:4px!important}section h2{letter-spacing:.04em;text-transform:uppercase;font-size:clamp(20px,3vw,30px)}</style>
 </head>
 <body>
 <header><div class="hbar">
@@ -307,7 +342,7 @@ form label{display:block}
 
 
 <section data-catalog-map style="padding:56px 20px;max-width:1100px;margin:0 auto"><h2 style="text-align:center;margin:0 0 20px;font-size:1.6rem">Find Us</h2><iframe title="Find Us" src="https://www.google.com/maps?q=428%20Main%20Street%2C%20Columbus%2C%20OH%2043215&output=embed" width="100%" height="320" style="border:0;width:100%;height:320px;border-radius:16px;display:block" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></section>
-<footer class="std-footer"><div class="wrap"><div class="fgrid">
+<section id="fix9tool" class="fix9tool"><div class="fix9wrap"><h2 class="">Boarding and care planner</h2><p class="fix9intro">Pick how long you need care for and see the plan.</p><select class="fix9sel" data-fix9-kind="select" aria-label="tool"><option value="">Choose…</option><option value="1" data-out-bn="খেলা, খাবার ও বিশ্রামের জায়গাসহ সারাদিনের যত্ন; ছবি পাঠিয়ে আপডেট দেওয়া হয়।" data-out-en="All-day care with play, food and rest space; photo updates sent to you." data-bn="একদিনের ডে-কেয়ার" data-en="One-day daycare">One-day daycare</option><option value="1" data-out-bn="নিজস্ব খাবারের রুটিন, প্রতিদিন হাঁটা/খেলা ও ভেট চেকসহ থাকা।" data-out-en="Stay with its own food routine, daily walks or play, and vet checks." data-bn="সাপ্তাহিক বোর্ডিং" data-en="A week of boarding">A week of boarding</option><option value="1" data-out-bn="সাপ্তাহিক ভেট পরীক্ষা, গ্রুমিং ও ভিডিও আপডেটসহ পূর্ণ যত্নের পরিকল্পনা সাজানো হয়।" data-out-en="A full care plan with weekly vet checks, grooming and video updates." data-bn="দীর্ঘমেয়াদি থাকা" data-en="Long stay">Long stay</option><option value="1" data-out-bn="ঢাকার ভেতরে বাসায় এসে পরীক্ষা ও টিকা; আগে থেকে সময় বুক করতে হয়।" data-out-en="Check-ups and vaccines at your home in Dhaka; book a time ahead." data-bn="বাসায় ভেট ভিজিট" data-en="Home vet visit">Home vet visit</option></select><div class="fix9out" id="fix9out" aria-live="polite"></div><p class="fix9cta"><a class="fix9btn" href="tel:+8801620554838"><span class="">Book care</span></a> <a class="fix9btn fix9wa" href="https://wa.me/8801811227735" target="_blank" rel="noopener">WhatsApp</a></p></div></section><section class="fix9tips"><div class="fix9wrap"><h2 class="">Pet care notes</h2><ul><li><span class="">Always keep the vaccine card handy.</span></li><li><span class="">Change to new food gradually.</span></li><li><span class="">See a vet promptly if your pet seems unwell.</span></li></ul></div></section><footer class="std-footer"><div class="wrap"><div class="fgrid">
 <div><h4>Ador Angina</h4>
 <p>Pet Atelier & Veterinary Hospital — Short North, Columbus, OH. Food, care, vet services and boarding at one address.</p></div>
 <div><h4>Quick links</h4>
@@ -565,4 +600,91 @@ form.addEventListener('submit',function(e){
 body{padding-bottom:84px}
 footer{padding-bottom:110px!important}
 </style>
+<style id="fix8">
+.fix8-card-img{width:100%;height:180px;object-fit:cover;border-radius:14px;display:block;margin:0 0 14px}
+.reveal,.rv{opacity:1!important;transform:none!important}
+img[src=""],img:not([src]){display:none!important}
+a[href="#fix8-social"]{display:none!important}
+</style><script id="fix8-contrast">(function(){
+function lum(c){var m=c.match(/[\d.]+/g);if(!m)return null;var r=+m[0],g=+m[1],b=+m[2];if(c.indexOf('color(srgb')===0){r*=255;g*=255;b*=255}if(m.length>3&&+m[3]===0)return null;function f(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4)}return 0.2126*f(r)+0.7152*f(g)+0.0722*f(b)}
+function ratio(a,b){return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05)}
+function run(){document.querySelectorAll('a,button').forEach(function(e){
+ var cs=getComputedStyle(e); if(cs.backgroundImage!=='none')return;
+ var bg=lum(cs.backgroundColor); if(bg===null)return;
+ var fg=lum(cs.color); if(fg===null)return;
+ if(ratio(fg,bg)<3.5){ var cc=ratio(0,bg)>ratio(1,bg)?'#111111':'#ffffff'; e.style.setProperty('color',cc,'important'); e.querySelectorAll('*').forEach(function(x){x.style.setProperty('color',cc,'important')}); }
+});} run(); setTimeout(run,900); new MutationObserver(function(){run()}).observe(document.body,{childList:true,subtree:true}); })();</script><nav class="fix9bar" aria-label="quick actions"><a href="tel:+8801620554838"><span class="">Call</span></a><a class="fix9bar-wa" href="https://wa.me/8801811227735" target="_blank" rel="noopener">WhatsApp</a><a class="fix9bar-book" id="fix9book" href="#fix9tool"><span class="">Vet booking</span></a></nav>
+<script id="fix9js">
+(function(){
+var langNow=function(){return document.documentElement.lang==='en'?'en':'bn'};
+var out=document.getElementById('fix9out');
+function show(bn,en){if(out)out.textContent=(langNow()==='en'?en:bn);}
+var sel=document.querySelector('.fix9sel');
+if(sel)sel.addEventListener('change',function(){
+ var o=sel.options[sel.selectedIndex]; if(!o||!o.value)return;
+ if(sel.dataset.fix9Kind==='finder'){
+   var re; try{re=new RegExp(o.value,'i')}catch(e){re=null}
+   var names=[];
+   if(re){document.querySelectorAll('h3,h4').forEach(function(h){
+     var card=h.closest('article,li,div'); var t=(card?card.textContent:h.textContent)||'';
+     if(re.test(t)&&h.textContent.trim()&&names.indexOf(h.textContent.trim())<0&&names.length<5)names.push(h.textContent.trim());
+   });}
+   var label=langNow()==='en'?o.dataset.labelEn:o.dataset.labelBn;
+   if(names.length){out.textContent=label+': '+names.join(' · ');}
+   else show('এই বিভাগের বিস্তারিত জানতে কল করুন — সিরিয়াল ও ফি জানিয়ে দেওয়া হবে।','Call us for details on this — we will share serial and fee information.');
+ }else show(o.dataset.outBn,o.dataset.outEn);
+});
+document.querySelectorAll('.fix9chip').forEach(function(c){c.addEventListener('click',function(){
+ document.querySelectorAll('.fix9chip').forEach(function(x){x.classList.remove('on')});c.classList.add('on');
+ show(c.dataset.outBn,c.dataset.outEn);});});
+var chks=document.querySelectorAll('.fix9chk');
+function updChecks(){var total=0,n=0;chks.forEach(function(c){if(c.checked){total+=+c.value;n++}});
+ if(!n){if(out)out.textContent='';return}
+ var hr=Math.floor(total/60),mn=total%60;
+ show(n+'টি সার্ভিস বেছে নিয়েছেন — মোট প্রায় '+hr+' ঘণ্টা '+(mn?mn+' মিনিট ':'')+'লাগবে। বিয়ের দিন হলে আগের দিন ট্রায়াল রাখুন।',
+    'You picked '+n+' services — about '+hr+'h '+(mn?mn+'m ':'')+'in total. For a wedding day, keep a trial the day before.');}
+chks.forEach(function(c){c.addEventListener('change',updChecks)});
+var bmiBtn=document.getElementById('fix9bmiBtn');
+if(bmiBtn)bmiBtn.addEventListener('click',function(){
+ var h=+document.getElementById('fix9h').value,w=+document.getElementById('fix9w').value;
+ if(!h||!w){show('উচ্চতা ও ওজন দুটোই দিন।','Please enter both height and weight.');return}
+ var bmi=w/Math.pow(h/100,2),catBn,catEn;
+ if(bmi<18.5){catBn='ওজন কম — মাসল বাড়ানোর ট্রেনিং ও খাবারের পরিকল্পনা লাগবে।';catEn='Underweight — muscle-building training and a food plan will help.'}
+ else if(bmi<25){catBn='স্বাভাবিক ওজন — ফিটনেস ধরে রাখতে সপ্তাহে ৩–৪ দিন ট্রেনিং করুন।';catEn='Normal weight — train 3–4 days a week to stay fit.'}
+ else if(bmi<30){catBn='ওজন একটু বেশি — কার্ডিও ও স্ট্রেংথ মিলিয়ে শুরু করুন, ডায়েট চার্ট ফ্রি।';catEn='Slightly overweight — start with cardio plus strength; diet chart is free.'}
+ else{catBn='ওজন বেশি — ট্রেনারের তত্ত্বাবধানে ধীরে শুরু করুন, আমরা পাশে আছি।';catEn='Obese range — start gently under a trainer; we are with you.'}
+ show('আপনার BMI '+bmi.toFixed(1)+' — '+catBn,'Your BMI is '+bmi.toFixed(1)+' — '+catEn);});
+/* sticky compact header if static */
+var hd=document.querySelector('header');
+if(hd&&getComputedStyle(hd).position==='static'){hd.style.position='sticky';hd.style.top='0';hd.style.zIndex='999';hd.style.background=getComputedStyle(document.body).backgroundColor;}
+/* bottom bar booking target */
+var book=document.getElementById('fix9book');
+if(book){var form=document.querySelector('form');var sec=form?form.closest('section'):null;
+ if(sec&&sec.id)book.href='#'+sec.id; else if(form){book.href='#';book.addEventListener('click',function(e){e.preventDefault();form.scrollIntoView({behavior:'smooth'});});}}
+/* open/closed badge guard */
+var ot=document.getElementById('openText');
+if(ot&&ot.textContent.trim()==='undefined')ot.textContent=ot.dataset.openEn||'Open now';
+/* language remnants */
+var DICT={'আমাদের অবস্থান':'Our Location','সামনে':'Next','← ক্যাটালগে ফিরুন':'← Back to catalog','পেছনে':'Previous','ক্রেতার মতামত':'Customer reviews','গ্রাহকদের মতামত':'Customer reviews'};
+document.addEventListener('click',function(ev){
+ var b=ev.target.closest('#langEn,#langBn,#langBtn,#le,#lb,.langbtn,[data-lang]'); if(!b)return;
+ setTimeout(function(){
+  var en=b.dataset&&b.dataset.lang?b.dataset.lang==='en':b.id==='langBtn'?b.textContent.trim()==='বাংলা':(b.id==='langEn'||b.id==='le'||b.textContent.trim()==='EN')?true:(b.id==='langBn'||b.id==='lb')?false:langNow()==='en';
+  document.documentElement.lang=en?'en':'bn';
+  var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var nodes=[];
+  while(walker.nextNode())nodes.push(walker.currentNode);
+  nodes.forEach(function(n){var t=n.textContent.trim();
+   if(en&&DICT[t]){n._fix9bn=n.textContent;n.textContent=n.textContent.replace(t,DICT[t]);}
+   else if(!en&&n._fix9bn){n.textContent=n._fix9bn;}});
+  document.querySelectorAll('#fix9tool [data-bn],.fix9tips [data-bn],.fix9bar [data-bn]').forEach(function(e){
+   if(e.children.length===0)e.textContent=en?e.dataset.en:e.dataset.bn;});
+  var s=document.querySelector('.fix9sel');
+  if(s&&s.options[0])s.options[0].textContent=en?'Choose…':'বেছে নিন…';
+  if(s&&s.value)s.dispatchEvent(new Event('change',{bubbles:true}));
+  var on=document.querySelector('.fix9chip.on'); if(on)on.click();
+  if(document.querySelector('.fix9chk:checked'))updChecks(); var bb=document.getElementById('fix9bmiBtn'); if(bb&&document.getElementById('fix9out').textContent)bb.click();
+ },80);
+});
+})();
+</script>
 </body></html>
